@@ -73,7 +73,8 @@ while True:
     page += 1
     time.sleep(0.4)
 
-todo = [c for c, a in arts.items() if "text" not in a]
+SINCE_MS = int(os.environ.get("BODIES_SINCE_MS", "1669852800000"))  # 2022-12-01: Gate hourly data start in 2023
+todo = [c for c, a in arts.items() if "text" not in a and a.get("releaseDate", 0) >= SINCE_MS]
 print(f"{len(arts)} articles listed (feed total {total}); {len(todo)} bodies to fetch", flush=True)
 for i, c in enumerate(todo):
     try:
