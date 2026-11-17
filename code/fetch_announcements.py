@@ -18,12 +18,16 @@ UA = {"User-Agent": "Mozilla/5.0 (research; announcement timing study)"}
 ERR = {"list": 0, "detail": 0, "parse": 0}
 
 
-def get(url, tries=4):
+def get(url, tries=5):
     for k in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 return json.load(r)
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError) as e:
+        except urllib.error.HTTPError as e:
+            if k == tries - 1:
+                raise
+            time.sleep(60 if e.code == 429 else 3 + 3 * k)  # Binance throttles the CMS detail endpoint
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError):
             if k == tries - 1:
                 raise
             time.sleep(2 + 3 * k)
@@ -91,7 +95,7 @@ for i, c in enumerate(todo):
     if i % 50 == 49:
         save(db)
         print(f"bodies {i + 1}/{len(todo)}  errors {ERR}", flush=True)
-    time.sleep(0.35)
+    time.sleep(1.0)
 db["errors"] = ERR
 db["fetched_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 save(db)
