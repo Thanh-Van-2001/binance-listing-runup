@@ -15,6 +15,9 @@ import urllib.request
 
 DATA = sys.argv[1]
 H = 3600
+GDIR = os.environ.get("GATE_DIR", "gate1h")  # gate1h (primary) or gate4h (secondary sample)
+SUF = os.environ.get("SUFFIX", "")
+BARSEC = 14400 if GDIR == "gate4h" else 3600
 UA = {"User-Agent": "Mozilla/5.0 (research)"}
 LOG = {"articles": 0, "by_kind": {}, "candidates": 0, "binance_errors": 0, "confirmed": 0, "identity_fail": [],
        "identity_missing": [], "no_gate_bar": []}
@@ -72,9 +75,9 @@ for a in arts.values():
 
 # ---------------------------------------------------------------- Gate history
 gate_first = {}
-for fn in os.listdir(os.path.join(DATA, "gate1h")):
+for fn in os.listdir(os.path.join(DATA, GDIR)):
     if fn.endswith("_USDT.csv"):
-        with open(os.path.join(DATA, "gate1h", fn)) as fh:
+        with open(os.path.join(DATA, GDIR, fn)) as fh:
             fh.readline()
             line = fh.readline()
         if line:
@@ -120,7 +123,7 @@ def close_at(market, nm, ts):
 
 
 def gate_close(sym, ts):
-    with open(os.path.join(DATA, "gate1h", sym + "_USDT.csv")) as fh:
+    with open(os.path.join(DATA, GDIR, sym + "_USDT.csv")) as fh:
         for row in csv.reader(fh):
             if row[0] == str(ts):
                 return float(row[2])
@@ -159,7 +162,7 @@ LOG["confirmed"] = len(out)
 
 # token identity: Gate vs Binance close 24 h after listing
 for e in out:
-    t = (e["listing"] // H) * H + 24 * H
+    t = (e["listing"] // BARSEC) * BARSEC + 24 * H  # a bar start on the Gate grid, 24 h after the listing bar
     b = close_at(e["bn_market"], e["bn_symbol"], t)
     g = gate_close(e["sym"], t)
     e["bn_px24"], e["gate_px24"] = b, g
@@ -175,13 +178,13 @@ for e in out:
 
 cols = ["sym", "type", "release", "listing", "code", "title", "bn_symbol", "bn_market", "mult", "bn_px24", "gate_px24",
         "identity_logdiff", "identity_ok"]
-with open(os.path.join(DATA, "events.csv.part"), "w", newline="", encoding="utf-8") as fh:
+with open(os.path.join(DATA, f"events{SUF}.csv.part"), "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
     w.writeheader()
     for e in out:
         w.writerow(e)
-os.replace(os.path.join(DATA, "events.csv.part"), os.path.join(DATA, "events.csv"))
-with open(os.path.join(DATA, "events_log.json"), "w") as fh:
+os.replace(os.path.join(DATA, f"events{SUF}.csv.part"), os.path.join(DATA, f"events{SUF}.csv"))
+with open(os.path.join(DATA, f"events_log{SUF}.json"), "w") as fh:
     json.dump(LOG, fh, indent=1)
 print(json.dumps({k: (v if not isinstance(v, list) else len(v)) for k, v in LOG.items()}, indent=1))
 print("types:", {t: sum(e["type"] == t and e.get("identity_ok") == 1 for e in out) for t in ("S", "F", "F2")})

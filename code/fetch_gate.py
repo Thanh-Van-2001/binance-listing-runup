@@ -14,7 +14,9 @@ import urllib.request
 
 OUT = sys.argv[1]
 START = int(sys.argv[2]) if len(sys.argv) > 2 else 1672531200  # 2023-01-01
-D = os.path.join(OUT, "gate1h")
+IV = sys.argv[3] if len(sys.argv) > 3 else "1h"  # 1h (primary) or 4h (secondary sample); Gate keeps 10,000 bars
+STEP = {"1h": 3600, "4h": 14400}[IV]
+D = os.path.join(OUT, "gate" + IV)
 os.makedirs(D, exist_ok=True)
 API = "https://api.gateio.ws/api/v4"
 UA = {"User-Agent": "Mozilla/5.0 (research)", "Accept": "application/json"}
@@ -42,7 +44,7 @@ with open(os.path.join(OUT, "gate_pairs.json.part"), "w") as fh:
     json.dump(pairs, fh)
 os.replace(os.path.join(OUT, "gate_pairs.json.part"), os.path.join(OUT, "gate_pairs.json"))
 LOG["pairs"] = len(pairs)
-now = int(time.time()) // 3600 * 3600
+now = int(time.time()) // STEP * STEP
 for i, p in enumerate(pairs):
     pid = p["id"]
     path = os.path.join(D, pid + ".csv")
@@ -52,7 +54,7 @@ for i, p in enumerate(pairs):
     rows, to = {}, now
     try:
         while to > START:
-            got = get(f"{API}/spot/candlesticks?currency_pair={pid}&interval=1h&limit=1000&to={to}")
+            got = get(f"{API}/spot/candlesticks?currency_pair={pid}&interval={IV}&limit=1000&to={to}")
             time.sleep(0.07)
             if not got:
                 break
@@ -61,7 +63,7 @@ for i, p in enumerate(pairs):
             first = min(int(r[0]) for r in got)
             if len(got) < 1000 or first >= to:
                 break
-            to = first - 3600
+            to = first - STEP
     except urllib.error.HTTPError as e:
         LOG["http_errors"] += 1
         LOG["error_pairs"].append([pid, e.code])
@@ -84,6 +86,6 @@ for i, p in enumerate(pairs):
     if i % 50 == 0:
         print(f"{i}/{len(pairs)} {pid} bars={len(rows)} log={ {k: v for k, v in LOG.items() if k != 'error_pairs'} }", flush=True)
 LOG["fetched_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-with open(os.path.join(OUT, "gate_fetch_log.json"), "w") as fh:
+with open(os.path.join(OUT, f"gate_fetch_log_{IV}.json"), "w") as fh:
     json.dump(LOG, fh, indent=1)
 print("DONE", {k: v for k, v in LOG.items() if k != "error_pairs"}, flush=True)

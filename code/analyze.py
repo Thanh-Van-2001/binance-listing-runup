@@ -12,7 +12,17 @@ from scipy import stats
 
 DATA, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
-H = 3600
+BH = int(os.environ.get("BAR_H", "1"))  # bar length in hours: 1 (primary) or 4 (pre-registered secondary sample)
+GDIR = os.environ.get("GATE_DIR", "gate1h")
+EVF = os.environ.get("EVENTS", "events.csv")
+H = 3600 * BH  # seconds per bar
+
+
+def b(hours):
+    """hours -> bars"""
+    return hours // BH
+
+
 NCTL = 10
 FRESH_AFTER = pd.Timestamp("2026-09-25", tz="UTC").timestamp()
 rng = np.random.default_rng(20261117)
@@ -20,10 +30,10 @@ rng = np.random.default_rng(20261117)
 # ------------------------------------------------------------------ price / volume matrices
 pairs = json.load(open(os.path.join(DATA, "gate_pairs.json")))
 meta = {p["id"]: p for p in pairs}
-files = sorted(f for f in os.listdir(os.path.join(DATA, "gate1h")) if f.endswith("_USDT.csv"))
+files = sorted(f for f in os.listdir(os.path.join(DATA, GDIR)) if f.endswith("_USDT.csv"))
 frames = {}
 for f in files:
-    d = pd.read_csv(os.path.join(DATA, "gate1h", f), usecols=["ts", "close", "quote_vol"])
+    d = pd.read_csv(os.path.join(DATA, GDIR, f), usecols=["ts", "close", "quote_vol"])
     if len(d):
         frames[f[:-9]] = d
 syms = sorted(frames)
@@ -44,12 +54,14 @@ print(f"matrix {T} hours x {len(syms)} pairs, from {pd.Timestamp(t_min, unit='s'
 
 lev = re.compile(r"\d+[LS]$")
 STABLE = {"USDC", "FDUSD", "TUSD", "DAI", "USDE", "USD1", "BUSD", "PYUSD", "USDP", "EUR", "EURI", "AEUR", "USDS", "RLUSD", "GUSD", "USDD", "FRAX", "LUSD", "XAUT", "PAXG"}
-stockish = {s for s in syms if "stock" in json.dumps(meta.get(s + "_USDT", {})).lower()}
+# tokenized stocks are recognised by their asset name (every pair carries a field named market_order_max_stock)
+stockish = {s for s in syms if "stock" in str(meta.get(s + "_USDT", {}).get("base_name", "")).lower()}
+print(f"control exclusions: {len(stockish)} tokenized stocks", flush=True)
 ctl_ok = np.array([not (lev.search(s) or s in STABLE or s in stockish) for s in syms])
 col = {s: j for j, s in enumerate(syms)}
 
 # ------------------------------------------------------------------ events
-ev = pd.read_csv(os.path.join(DATA, "events.csv"))
+ev = pd.read_csv(os.path.join(DATA, EVF))
 ev = ev[ev.identity_ok == 1].copy()
 ann_all = json.load(open(os.path.join(DATA, "announcements.json"), encoding="utf-8"))["articles"]
 named = {}  # coin -> list of announcement times (any catalog-48 article naming it in the title)
@@ -67,7 +79,7 @@ for s, arr in named_arr.items():
         continue
     for a in arr:
         ha = int((a - t_min) // H)
-        EXC[max(0, ha - 720):max(0, min(T, ha + 721)), j] = True
+        EXC[max(0, ha - b(720)):max(0, min(T, ha + b(720) + 1)), j] = True
 CS = np.vstack([np.zeros((1, len(syms)), np.int32), np.cumsum(HAS, axis=0, dtype=np.int32)])  # CS[i] = sum HAS[:i]
 
 
@@ -76,28 +88,30 @@ def excluded_near(h):
 
 
 def coverage(h):
-    """share of hours with volume in [h-192, h+24)"""
-    return (CS[h + 24] - CS[h - 192]) / 216.0
+    """share of bars with volume in [h-192h, h+24h)"""
+    return (CS[h + b(24)] - CS[h - b(192)]) / float(b(216))
 
 
 def windows(h, hl=None):
-    out = {"pre24": LC[h - 1] - LC[h - 25], "pre4": LC[h - 1] - LC[h - 5], "post24": LC[h + 23] - LC[h - 1]}
+    # bar h contains the announcement; the price at its start is the close of bar h-1
+    out = {"pre24": LC[h - 1] - LC[h - 1 - b(24)], "pre4": LC[h - 1] - LC[h - 1 - max(1, b(4))],
+           "post24": LC[h - 1 + b(24)] - LC[h - 1]}
     if hl is not None:
         out["ann2list"] = LC[max(hl - 1, h - 1)] - LC[h - 1]
-    base = V[h - 192:h - 24].mean(0) * 24
-    out["vol24"] = np.log((V[h - 24:h].sum(0) + 1.0) / (base + 1.0))
+    base = V[h - b(192):h - b(24)].mean(0) * b(24)
+    out["vol24"] = np.log((V[h - b(24):h].sum(0) + 1.0) / (base + 1.0))
     return out
 
 
 def match(h, j_event, k=NCTL, extra=None, vol_match=False):
-    elig = ctl_ok & (coverage(h) >= 0.9) & ~excluded_near(h) & np.isfinite(LC[h - 193]) & np.isfinite(LC[h + 23])
+    elig = ctl_ok & (coverage(h) >= 0.9) & ~excluded_near(h) & np.isfinite(LC[h - 1 - b(192)]) & np.isfinite(LC[h - 1 + b(24)])
     elig[j_event] = False
     if extra is not None:
         elig &= extra
-    mom = LC[h - 25] - LC[h - 193]
+    mom = LC[h - 1 - b(24)] - LC[h - 1 - b(192)]
     dist = np.abs(mom - mom[j_event])
     if vol_match:
-        lv = np.log1p(V[h - 192:h - 24].sum(0))
+        lv = np.log1p(V[h - b(192):h - b(24)].sum(0))
         dist = dist / np.nanstd(mom[elig]) + np.abs(lv - lv[j_event]) / np.nanstd(lv[elig])
     dist[~elig] = np.inf
     idx = np.argpartition(dist, k)[:k]
@@ -110,7 +124,7 @@ for _, e in ev.iterrows():
     j = col.get(e.sym)
     h = int((e.release // H) * H - t_min) // H
     hl = int((e.listing // H) * H - t_min) // H
-    if j is None or h - 193 < 0 or h + 24 >= T:
+    if j is None or h - 1 - b(192) < 0 or h + b(24) >= T:
         continue
     cov = coverage(h)[j]
     if cov < 0.9:
@@ -119,7 +133,7 @@ for _, e in ev.iterrows():
     ctl = match(h, j)
     w = windows(h, hl)
     r = dict(sym=e.sym, code=e.code, type=e.type, release=e.release, listing=e.listing, h=h, cov=cov,
-             lag_h=(e.listing - e.release) / H, nctl=len(ctl))
+             lag_h=(e.listing - e.release) / 3600, nctl=len(ctl))
     for k, v in w.items():
         r[k] = v[j]
         r["ar_" + k] = v[j] - np.nanmean(v[ctl])
@@ -168,11 +182,11 @@ def summarize(D, label):
 
 R = {"primary": summarize(kept[kept.type.isin(["S", "F"])], "PRIMARY (S+F)")}
 P = kept[kept.type.isin(["S", "F"])]
-p2 = {"post24": R["primary"]["ar_post24"]["p"], "vol24": R["primary"]["ar_vol24"]["p"]}
+p2 = {k: R["primary"]["ar_" + k]["p"] for k in ("post24", "vol24") if "ar_" + k in R["primary"]}
 order = sorted(p2, key=p2.get)
 adj, run = {}, 0.0
 for i, k in enumerate(order):
-    run = max(run, min(1.0, (2 - i) * p2[k]))
+    run = max(run, min(1.0, (len(p2) - i) * p2[k]))
     adj[k] = run
 R["holm_H2_H3"] = adj
 R["fresh"] = summarize(P[P.release > FRESH_AFTER], "FRESH (announced after 2026-09-24)") if (P.release > FRESH_AFTER).sum() > 2 else {}
@@ -188,33 +202,33 @@ R["weekday_only"] = summarize(P[~P.wkend], "weekday announcements")
 
 # ------------------------------------------------------------------ placebo: 1,000 random pseudo-event times per event
 print("\nplacebo ...", flush=True)
-hs = np.arange(200, T - 30)
+hs = np.arange(b(200), T - b(30))
 pools = []
 for s in P.sym:
     j = col[s]
-    cov_ok = (CS[hs + 24, j] - CS[hs - 192, j]) / 216.0 >= 0.9
+    cov_ok = (CS[hs + b(24), j] - CS[hs - b(192), j]) / float(b(216)) >= 0.9
     pools.append((j, hs[~EXC[hs, j] & cov_ok]))
-R_meta_pool = [len(p) for _, p in pools]
 B = 1000
 plac = np.full(B, np.nan)
-for b in range(B):
+for rep in range(B):
     vals = []
     for j, pool in pools:
         if len(pool) == 0:
             continue
         h = int(rng.choice(pool))
         ctl = match(h, j)
-        x = LC[h - 1] - LC[h - 25]
-        vals.append(x[j] - np.nanmean(x[ctl]))
-    plac[b] = np.nanmean(vals)
-    if b % 100 == 0:
-        print(f"  placebo {b}/{B}", flush=True)
+        x = LC[h - 1] - LC[h - 1 - b(24)]
+        if len(ctl):
+            vals.append(x[j] - np.nanmean(x[ctl]))
+    plac[rep] = np.nanmean(vals) if vals else np.nan
+    if rep % 100 == 0:
+        print(f"  placebo {rep}/{B}", flush=True)
 np.save(os.path.join(OUT, "placebo.npy"), plac)
 obs = R["primary"]["ar_pre24"]["mean"]
 R["placebo"] = dict(B=B, mean=float(np.nanmean(plac)), sd=float(np.nanstd(plac)), q95=float(np.nanquantile(plac, 0.95)),
                     p_upper=float((np.sum(plac >= obs) + 1) / (B + 1)))
 print("placebo:", R["placebo"])
-R["meta"] = dict(hours=int(T), pairs=len(syms), start=str(pd.Timestamp(t_min, unit="s")), end=str(pd.Timestamp(t_max, unit="s")),
+R["meta"] = dict(bar_hours=BH, bars=int(T), pairs=len(syms), tokenized_stocks_excluded=len(stockish), start=str(pd.Timestamp(t_min, unit="s")), end=str(pd.Timestamp(t_max, unit="s")),
                  events_identity_ok=int(len(ev)), analysed=int(len(kept)), primary=int(len(P)))
 json.dump(R, open(os.path.join(OUT, "results.json"), "w"), indent=1)
 print("written", os.path.join(OUT, "results.json"))
