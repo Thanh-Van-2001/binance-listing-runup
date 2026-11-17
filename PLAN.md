@@ -30,5 +30,11 @@ Earlier exploratory work (Sept 2026) on 56 events with 4-hour bars found +42.6 p
 ## Robustness (all pre-listed)
 Winsorised (1%/99%) abnormal returns; median instead of mean controls; 5 and 20 controls; spot-only and perpetual-only Gate markets; by year; excluding announcements on weekends; event types S, F, F2 separately; 4-hour secondary sample; matching additionally on trailing volume.
 
+## Amendment 1 (2026-11-17, while the data were downloading, before any expanded-sample result was seen)
+- **Overlap with the exploratory work.** The exploratory coin list was not kept, and the primary sample covers the same period, so it is not independent of the Sept 2026 exploration. It differs in anchor (announcement time, not listing time), bar size (1h, not 4h), windows and control design. A **fresh-sample check** is added: H1 on events announced after 2026-09-24 (the exploration date) only, reported next to the primary test whatever its size.
+- **Token identity.** The same ticker can be a different token on Gate and Binance. An event is kept only if the Gate close and the Binance close (spot, else USDⓈ-M perpetual) 24 hours after the Binance listing time differ by less than 5% in log terms; dropped events are counted and listed.
+- **Data coverage.** Missing hourly bars are treated as no trade (price carried forward). Events and candidate controls need at least 90% of hours with volume in [-192h, +24h]; leveraged tokens (3L/3S/5L/5S), stablecoins and tokenized stocks are not controls.
+- **Bar timing.** Gate bars are stamped with their open time. The price at the start of the announcement hour is the close of bar t0-1h; pre-window returns end there, post-window returns start there.
+
 ## What would count against the leakage reading
 H1 fails; or the placebo distribution puts the observed mean above the 5% tail less than 95% of the time; or the run-up is explained by other news (checked for the 10 largest events by reading the coin's own announcements, reported descriptively).
