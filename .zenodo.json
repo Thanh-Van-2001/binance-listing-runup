@@ -1,0 +1,23 @@
+{
+  "title": "Price run-ups before Binance listing announcements: code, pre-analysis plan, derived results and manuscript",
+  "upload_type": "software",
+  "description": "Pre-registered event study of price run-ups on Gate.io before Binance listing announcements (Binance announcement catalog 48). Contains the pre-analysis plan (committed 2026-11-17 before any event data), fetchers, event builder, analysis code, derived results (abnormal returns per event, placebo draws, result summaries, news check), a log of deviations, and the manuscript. Raw exchange data are not included (exchange terms); the code downloads them again and SHA-256 checksums of the raw files are provided.",
+  "creators": [
+    {
+      "name": "Nguyen, Thanh Van",
+      "affiliation": "Tsinghua Shenzhen International Graduate School, Tsinghua University",
+      "orcid": "0009-0002-5287-5741"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "cryptocurrency",
+    "exchange listings",
+    "information leakage",
+    "event study",
+    "pre-registration",
+    "Binance",
+    "Gate.io"
+  ],
+  "access_right": "open"
+}
