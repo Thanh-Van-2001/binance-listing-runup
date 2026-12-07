@@ -1,0 +1,13 @@
+sym,type,release,listing,code,title,bn_symbol,bn_market,mult,bn_px24,gate_px24,identity_logdiff,identity_ok
+GUA,F,1766306007,1766311200,9e90affc1f364000b4ed299a64f3f5bc,"Binance Futures Will Launch USDⓈ-Margined ZKPUSDT, GUAUSDT and IRUSDT Perpetual Contract (2025-12-21)",GUAUSDT,fut,1.0,0.14183,0.14182,0.0001,1
+MAGMA,F,1767181510,1767186000,f5765e4f306042bd8a0cebf546fafd78,Binance Futures Will Launch USDⓈ-Margined COLLECTUSDT and MAGMAUSDT Perpetual Contracts (2025-12-31),MAGMAUSDT,fut,1.0,0.13444,0.1349,0.0034,1
+ZKP,S,1767782346,1767794400,51881f9d018242ce80bed6ce015de2a7,Binance Will List 币安人生 (币安人生) and zkPass (ZKP) with Seed Tag Applied,ZKPUSDT,spot,1.0,0.1704,0.1703,0.0006,1
+AIA,F,1768565878,1768906800,31ec31401a8f43ae821f80351fa94857,Binance Futures Will Launch USDⓈ-Margined SPORTFUNUSDT and AIAUSDT Perpetual Contracts (2026-01-16),AIAUSDT,fut,1.0,0.26023,0.25927,0.0037,1
+CFG,S,1773656559,1773666000,bcd4473a511948bf8b305f0f6a695313,Binance Will List Centrifuge (CFG) with Seed Tag Applied,CFGUSDT,spot,1.0,0.1609,0.16087,0.0002,1
+SPCX,F,1779334220,1779336000,4a9484ee10b347d287f514ee3fdd6a29,Binance Futures Will Launch USDⓈ-Margined SPCXUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-05-21),SPCXUSDT,fut,1.0,210.12,853.99,1.4022,0
+OPG,S,1779434315,1779451200,4de6272354be421ba51ea042fd273a8d,Binance Will List Genius Terminal (GENIUS) and OpenGradient (OPG) with Seed Tag Applied,OPGUSDT,spot,1.0,0.2137,0.2137,0.0,1
+GENIUS,S,1779434315,1779451200,4de6272354be421ba51ea042fd273a8d,Binance Will List Genius Terminal (GENIUS) and OpenGradient (OPG) with Seed Tag Applied,GENIUSUSDT,spot,1.0,0.6452,0.6458,0.0009,1
+ZEST,F,1780577062,1780581600,61e41ce0e4b74dc7a794cc6bf9c57d38,Binance Futures Will Launch USDⓈ-Margined ZESTUSDT and BTWUSDT Perpetual Contracts (2026-06-04),ZESTUSDT,fut,1.0,0.22348,0.22338,0.0004,1
+AERO,S,1784273401,1784304000,1631198cd282431bbb5fbd333106a413,Binance Will List Aerodrome (AERO) with Seed Tag Applied,AEROUSDT,spot,1.0,0.4517,0.452,0.0007,1
+PONS,F,1788674111,1788674400,ca3196e008da448da107d397bae0b4b0,Binance Futures Will Launch USDⓈ-Margined PONSUSDT and 哈基米USDT Perpetual Contracts (2026-09-06),PONSUSDT,fut,1.0,0.7733,0.77229,0.0013,1
+HYPE,S,1790235038,1790247600,d49de208bb6d4a26b02677d7c3d89b5d,Binance Will List Hyperliquid (HYPE) with Seed Tag Applied,HYPEUSDT,spot,1.0,93.37,93.36,0.0001,1

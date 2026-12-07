@@ -1,0 +1,198 @@
+sym,type,release,listing,code,title,bn_symbol,bn_market,mult,bn_px24,gate_px24,identity_logdiff,identity_ok
+FET,F2,1673589605,1673920800,92f8c95638d94627961641c0e6a9edef,Binance Futures Will Launch USDⓈ-M FET Perpetual Contracts with Up to 20X Leverage,FETUSDT,fut,1.0,0.2749,0.27515,0.0009,1
+HOOK,F2,1674188403,1674442800,7ac9bbff06b94316af623560b3de21ad,Binance Futures Will Launch USDⓈ-M HOOK Perpetual Contracts with Up to 20X Leverage,HOOKUSDT,fut,1.0,3.051,3.04543,0.0018,1
+MAGIC,F2,1674462607,1674615600,5d5f7e0d340a4a5699c80b0f5231ceb4,Binance Futures Will Launch USDⓈ-M MAGIC Perpetual Contracts with Up to 20X Leverage,MAGICUSDT,fut,1.0,1.244,1.23904,0.004,1
+MINA,F2,1675408255,1675767600,0ba7a74822184f9bb183f502ee68e80e,Binance Futures Will Launch USDⓈ-M MINA and HIGH Perpetual Contracts with Up to 20X Leverage,MINAUSDT,fut,1.0,0.8492,0.84822,0.0012,1
+HIGH,F2,1675408255,1675735200,0ba7a74822184f9bb183f502ee68e80e,Binance Futures Will Launch USDⓈ-M MINA and HIGH Perpetual Contracts with Up to 20X Leverage,HIGHUSDT,fut,1.0,4.461,4.455,0.0013,1
+ASTR,F2,1676282412,1676340000,e04cf4bc4fbd41cbae44fb4a31ddcee0,Binance Futures Will Launch USDⓈ-M ASTR Perpetual Contracts with Up to 20X Leverage,ASTRUSDT,fut,1.0,0.08514,0.085201,0.0007,1
+GMX,F2,1676547005,1676642400,8ad0ecaa72ec43229bc32f8fc519e8ef,Binance Futures Will Launch USDⓈ-M GMX Perpetual Contracts with Up to 20X Leverage,GMXUSDT,fut,1.0,81.51,81.357,0.0019,1
+GNS,S,1676619260,1676631600,879934f2ae8c40b8a6fab68f713bb73a,Binance Will List Gains Network (GNS) in the Innovation Zone,GNSUSDT,spot,1.0,10.45,10.4627,0.0012,1
+CFX,F2,1676871342,1676901600,28408f1dd1ce440d874b795ccc40fe15,Binance Futures Will Launch USDⓈ-M CFX Perpetual Contracts with Up to 20X Leverage,CFXUSDT,fut,1.0,0.3179,0.317998,0.0003,1
+STX,F2,1676947519,1676988000,e0aa73262d384ed3a616a4a66f59c9b5,Binance Futures Will Launch USDⓈ-M STX and COCOS Perpetual Contracts with Up to 20X Leverage,STXUSDT,fut,1.0,0.7572,0.7549,0.003,1
+ACH,F2,1677034817,1677074400,73fdad20457b41e09bda8c73c893b83d,Binance Futures Will Launch USDⓈ-M ACH Perpetual Contracts with Up to 20X Leverage,ACHUSDT,fut,1.0,0.0448,0.044848,0.0011,1
+SYN,S,1677047419,1677060000,891a788211d9432e9c85b9b87f35ebfa,Binance Will List Synapse (SYN) in the Innovation Zone,SYNUSDT,spot,1.0,1.5448,1.5312,0.0088,1
+SSV,F2,1677128401,1677240000,58ae6bab2d9249039cc65146d5af44a0,Binance Futures Will Launch USDⓈ-M SSV Perpetual Contracts with Up to 20X Leverage,SSVUSDT,fut,1.0,40.63,40.2966,0.0082,1
+CKB,F2,1677492001,1677585600,885443a304ba4193bf850f9ebd28408b,Binance Futures Will Launch USDⓈ-M CKB Perpetual Contracts with Up to 20X Leverage,CKBUSDT,fut,1.0,0.005463,0.0054579,0.0009,1
+PERP,F2,1677834510,1678104000,e970674b8a4048f69088d21d53a11cb4,Binance Futures Will Launch USDⓈ-M PERP Perpetual Contract with Up to 20X Leverage,PERPUSDT,fut,1.0,1.0168,1.01747,0.0007,1
+LQTY,F2,1678335861,1678449600,dc1fa8e36e8c4cbdb6f200bd3aac916e,Binance Futures Will Launch USDⓈ-M LQTY Perpetual Contract with Up to 20X Leverage,LQTYUSDT,fut,1.0,1.9475,1.9661,0.0095,1
+JOE,F2,1679990405,1680091200,e9113e48b61a46ca93632920de9b0d19,Binance Futures Will Launch USDⓈ-M JOE Perpetual Contract with Up to 20X Leverage,JOEUSDT,fut,1.0,0.578,0.57528,0.0047,1
+TLM,F2,1680087603,1680177600,bd18df283ead40d09fd60c8eab984e41,"Binance Futures Will Launch USDT-Margined AMB, LEVER and TLM Perpetual Contracts with Up to 20X Leverage",TLMUSDT,fut,1.0,0.01972,0.019725,0.0003,1
+RDNT,S,1680146454,1680159600,2fc7b93cb25040cea40a6c6e24573cce,Binance Will List Radiant Capital (RDNT) in the Innovation Zone,RDNTUSDT,spot,1.0,0.3743,0.37457,0.0007,1
+RDNT,F2,1680593107,1680696000,264deffb7b1a4606867c760af485e81e,Binance Futures Will Launch USDⓈ-M RDNT Perpetual Contract with Up to 20X Leverage,RDNTUSDT,fut,1.0,0.3288,0.32877,0.0001,1
+HFT,F2,1680682504,1680782400,8a9f1c722e8c4a91830cd84d29ee5e3e,Binance Futures Will Launch USDⓈ-M HFT Perpetual Contract with Up to 20X Leverage,HFTUSDT,fut,1.0,0.616,0.61642,0.0007,1
+XVS,F2,1681269904,1681351200,7d5bc005a0ab4a82a6a4c08d5cee15ed,Binance Futures Will Launch USDⓈ-M XVS Perpetual Contract with Up to 20X Leverage,XVSUSDT,fut,1.0,7.037,7.0253,0.0017,1
+BLUR,F,1682598365,1682683200,00b84a2f4a9b44e184722acdbb6d2629,Binance Futures Will Launch USDⓈ-M BLUR Perpetual Contract with Up to 20X Leverage,BLURUSDT,fut,1.0,0.7106,0.7104,0.0003,1
+IDEX,F2,1683009063,1683115200,c43f0ab6145d47ce832234cb4be13816,Binance Futures Will Launch USDⓈ-M IDEX Perpetual Contract With Up to 20X Leverage,IDEXUSDT,fut,1.0,0.10964,0.1096,0.0004,1
+FLOKI,S,1683285604,1683309600,f68a3bc6eb014ed9bacf1d6c71dc1134,Binance Will List FLOKI (FLOKI) and Pepe (PEPE) in the Innovation Zone,FLOKIUSDT,spot,1.0,4.103e-05,4.10139e-05,0.0004,1
+PEPE,S,1683285604,1683309600,f68a3bc6eb014ed9bacf1d6c71dc1134,Binance Will List FLOKI (FLOKI) and Pepe (PEPE) in the Innovation Zone,PEPEUSDT,spot,1.0,2.58e-06,2.57798e-06,0.0008,1
+FLOKI,F2,1683379411,1683388800,cb89820730db4065b1d406350f6c0d9d,Binance Futures Will Launch USDⓈ-M 1000FLOKI Perpetual Contract With Up to 20x Leverage,1000FLOKIUSDT,fut,1000.0,0.03972,3.97772e-05,0.0014,1
+RAD,F2,1683615009,1683720000,81c80244a5fb4bfab3cea51cd2ed325b,Binance Futures Will Launch USDⓈ-M RAD Perpetual Contract With Up to 20X Leverage,RADUSDT,fut,1.0,2.228,2.2303,0.001,1
+UMA,F2,1683630617,1683720000,43b65b11d6ec4583ab47b3ff72b67601,Binance Futures Will Launch USDⓈ-M UMA Perpetual Contract With Up to 20X Leverage,UMAUSDT,fut,1.0,2.475,2.4785,0.0014,1
+NMR,F2,1687334423,1687435200,3e95295a2c554f87b27e7ecf544e1e61,Binance Futures Will Launch USDⓈ-M NMR Perpetual Contract With Up to 20X Leverage,NMRUSDT,fut,1.0,13.53,13.5239,0.0005,1
+PENDLE,S,1688365335,1688378400,56c9c5899f3747b2b9a0452450f5eb24,Binance Will List Pendle (PENDLE) in the Innovation Zone,PENDLEUSDT,spot,1.0,0.8817,0.88171,0.0,1
+PENDLE,F2,1690424401,1690509600,abd47df1217646639b297b8b9850d7db,Binance Futures Will Launch USDⓈ-M PENDLE Perpetual Contract With Up to 20x Leverage,PENDLEUSDT,fut,1.0,0.7638,0.76464,0.0011,1
+ARKM,F2,1690455603,1690509600,25df92f5680242f3a45dd8fc53969830,Binance Futures Will Launch USDⓈ-M ARKM Perpetual Contract With Up to 20x Leverage,ARKMUSDT,fut,1.0,0.5209,0.52115,0.0005,1
+AGLD,F2,1690540819,1690596000,7bf08e1f38ed4316a9c5477bfbe21889,Binance Futures Will Launch USDⓈ-M AGLD Perpetual Contract With Up to 20x Leverage,AGLDUSDT,fut,1.0,0.7188,0.7196,0.0011,1
+YGG,F2,1691152225,1691204400,41f762a6369445e9ae67b3766447552e,Binance Futures Will Launch USDⓈ-M YGG Perpetual Contract With Up to 20x Leverage,YGGUSDT,fut,1.0,0.4628,0.46323,0.0009,1
+BNT,F2,1691553667,1691668800,e59b61e52ad24b43bd1032052ea3a025,Binance Futures Will Launch USDⓈ-M BNT Perpetual Contract With Up to 20x Leverage,BNTUSDT,fut,1.0,0.5404,0.54266,0.0042,1
+OXT,F2,1691661026,1691755200,9d9f7625bf284091a590aff1e308f3d9,Binance Futures Will Launch USDⓈ-M OXT Perpetual Contract With Up to 20x Leverage,OXTUSDT,fut,1.0,0.07575,0.07612,0.0049,1
+GLMR,F2,1695645506,1695690000,155dd1d3b26d48918d75d263833a5d1d,Binance Futures Will Launch USDⓈ-M GLMR Perpetual Contract With Up to 10x Leverage,GLMRUSDT,fut,1.0,0.23,0.23099,0.0043,1
+BICO,F2,1695870605,1695902400,9d38d2eb114b441ead0fc90a75893235,Binance Futures Will Launch USDⓈ-M BICO Perpetual Contract With Up to 10x Leverage,BICOUSDT,fut,1.0,0.2532,0.25399,0.0031,1
+STRAX,F2,1696936465,1696989600,b64ac7bcfca54d2b8042c7aa0cfc5afe,Binance Futures Will Launch USDⓈ-M STRAX Perpetual Contract With Up to 10x Leverage,STRAXUSDT,fut,1.0,0.7268,0.72715,0.0005,1
+ORBS,F,1697506436,1697522400,93710257326b4f33aed7d8b7b73746d1,Binance Futures Will Launch USDⓈ-M ORBS Perpetual Contract With Up to 20x Leverage,ORBSUSDT,fut,1.0,0.05439,0.054335,0.001,1
+WAXP,F2,1697606833,1697637600,5d2d3a74fe6c4c89ac8eaac2959383d6,Binance Futures Will Launch USDⓈ-M STPT and WAXP Perpetual Contracts With Up to 50x Leverage,WAXPUSDT,fut,1.0,0.05692,0.057299,0.0066,1
+BSV,F,1697771703,1697803200,21802d4be7ce4e4a880e2990a6775422,Binance Futures Will Launch USDⓈ-M BSV Perpetual Contract With Up to 50x Leverage,BSVUSDT,fut,1.0,54.09,54.02,0.0013,1
+RIF,F2,1697862003,1697889600,cdeaa008a1484ba0974f4359a31d29c3,Binance Futures Will Launch USDⓈ-M RIF Perpetual Contract With Up to 50x Leverage,RIFUSDT,fut,1.0,0.09065,0.090879,0.0025,1
+GAS,F2,1698151948,1698199200,d8b596b131b64130940798961d73a8b5,Binance Futures Will Launch USDⓈ-M POLYX and GAS Perpetual Contracts With Up to 50x Leverage,GASUSDT,fut,1.0,2.921,2.918,0.001,1
+POLYX,F2,1698151948,1698199200,d8b596b131b64130940798961d73a8b5,Binance Futures Will Launch USDⓈ-M POLYX and GAS Perpetual Contracts With Up to 50x Leverage,POLYXUSDT,fut,1.0,0.2219,0.2228,0.004,1
+POWR,F2,1698321002,1698372000,c40a1707de63466f9aa14fd046c75e81,Binance Futures Will Launch USDⓈ-M POWR Perpetual Contract With Up to 50x Leverage,POWRUSDT,fut,1.0,0.231,0.2306,0.0017,1
+SNT,F2,1698892513,1698926400,2e53db8e7af34d7dae7310e4a4336cdd,Binance Futures Will Launch USDⓈ-M SNT Perpetual Contract With Up to 50x Leverage,SNTUSDT,fut,1.0,0.05272,0.05283,0.0021,1
+CAKE,F2,1698910232,1698926400,a33e70c5215841299b4d4614918b93a5,Binance Futures Will Launch USDⓈ-M CAKE Perpetual Contract With Up to 50x Leverage,CAKEUSDT,fut,1.0,1.5101,1.5081,0.0013,1
+TWT,F2,1698988203,1699020000,a45e7c4a2ca44921b13da66f291e22b8,Binance Futures Will Launch USDⓈ-M TWT Perpetual Contract With Up to 50x Leverage,TWTUSDT,fut,1.0,1.2952,1.2928,0.0019,1
+ORDI,S,1699339453,1699358400,4bd64404aa384fe5a00e0f9b131035db,Binance Will List ORDI (ORDI) with Seed Tag Applied,ORDIUSDT,spot,1.0,12.478,12.47,0.0006,1
+ORDI,F2,1699342203,1699358400,5b64c7eaf295445584f222adfbf8d723,Binance Futures Will Launch USDⓈ-M ORDI Perpetual Contract With Up to 50x Leverage,ORDIUSDT,fut,1.0,12.472,12.47,0.0002,1
+STEEM,F2,1699431187,1699452000,cc99eaae257f4443bfcee68d39092620,Binance Futures Will Launch USDⓈ-M STEEM Perpetual Contract With Up to 50x Leverage,STEEMUSDT,fut,1.0,0.2906,0.2895,0.0038,1
+BADGER,F2,1699503088,1699531200,ed2fd215f6884f14a0a321e70f1fa5be,Binance Futures Will Launch USDⓈ-M BADGER Perpetual Contract With Up to 50x Leverage,BADGERUSDT,fut,1.0,4.322,4.3275,0.0013,1
+ILV,F2,1699613867,1699632000,7af5eefa0e1c433c996aadce389bafe5,Binance Futures Will Launch USDⓈ-M ILV Perpetual Contract With Up to 50x Leverage,ILVUSDT,fut,1.0,94.92,94.82,0.0011,1
+MBL,F2,1699956293,1699974000,d7e84d0cbade4525bd55e61e7ee0f83a,Binance Futures Will Launch USDⓈ-M MBL Perpetual Contract With Up to 50x Leverage,MBLUSDT,fut,1.0,0.006244,0.006246,0.0003,1
+KAS,F,1700141887,1700186400,7cda5be3429d4e1da2ad8e23c120a7fb,Binance Futures Will Launch USDⓈ-M KAS Perpetual Contract With Up to 50x Leverage,KASUSDT,fut,1.0,0.13593,0.135683,0.0018,1
+BEAMX,F2,1700203809,1700226000,25c05ab82d674c7396eab887d1384b05,Binance Futures Will Launch USDⓈ-M BEAMX Perpetual Contract With Up to 50x Leverage,BEAMXUSDT,fut,1.0,0.008134,0.00813,0.0005,1
+BONK,F,1700649023,1700661600,7b3f500e0eec40f380023b4ff0ccca18,Binance Futures Will Launch USDⓈ-M 1000BONK and PYTH Perpetual Contracts With Up to 50x Leverage,1000BONKUSDT,fut,1000.0,0.004261,4.266e-06,0.0012,1
+SUPER,F2,1700988341,1701003600,0712d23fc1934e17996a8c7a58716d30,Binance Futures Will Launch USDⓈ-M SUPER Perpetual Contract With Up to 50x Leverage,SUPERUSDT,fut,1.0,0.325,0.32454,0.0014,1
+USTC,F2,1701066903,1701086400,91deccb2e146483383617db8b8fcaba1,Binance Futures Will Launch USDⓈ-M USTC Perpetual Contract With Up to 50x Leverage,USTCUSDT,fut,1.0,0.04072,0.04075,0.0007,1
+ONG,F2,1701081932,1701090000,fc5b48ff9a6f4d01abd2acff0eee0c83,Binance Futures Will Launch USDⓈ-M ONG Perpetual Contract With Up to 50x Leverage,ONGUSDT,fut,1.0,0.4419,0.4423,0.0009,1
+ETHW,F,1701154262,1701172800,57d1c97e35d84f278b071bd092626f51,Binance Futures Will Launch USDⓈ-M ETHW Perpetual Contract With Up to 50x Leverage,ETHWUSDT,fut,1.0,2.762,2.7557,0.0023,1
+SATS,F,1702368945,1702389600,a86323c8ac774e85ba77a497f8f88e7f,Binance Futures Will Launch USDⓈ-M 1000SATS Perpetual Contract With Up to 50x Leverage,1000SATSUSDT,fut,1000.0,0.000512,5.109e-07,0.0022,1
+AUCTION,F2,1702632304,1702645200,bc79a7505e2e432b87dfa1e3f4e59f5c,Binance Futures Will Launch USDⓈ-M AUCTION Perpetual Contract With Up to 50x Leverage,AUCTIONUSDT,fut,1.0,29.54,29.582,0.0014,1
+RATS,F,1702640460,1702648800,c6eb2557f7a94f8db24ffda21ef0346e,Binance Futures Will Launch USDⓈ-M 1000RATS Perpetual Contract With Up to 50x Leverage,1000RATSUSDT,fut,1000.0,0.41797,0.00041709,0.0021,1
+MOVR,F2,1703575533,1703592000,711588ec360e460d840d7a18472c9617,Binance Futures Will Launch USDⓈ-M MOVR Perpetual Contract With Up to 50x Leverage,MOVRUSDT,fut,1.0,24.933,24.889,0.0018,1
+WIF,F,1705562715,1705586400,5c6cb594550247aea7c93a47c0156b17,Binance Futures Will Launch USDⓈ-M WIF Perpetual Contract With Up to 50x Leverage,WIFUSDT,fut,1.0,0.3611,0.3608,0.0008,1
+LSK,F2,1706164815,1706191200,835091458d704f878ccdc17c287df31b,Binance Futures Will Launch USDⓈ-M LSK Perpetual Contract With Up to 50x Leverage,LSKUSDT,fut,1.0,1.232,1.2385,0.0053,1
+PYTH,S,1706860207,1706875200,f36074f9caa6474fa44fdb18503183d6,Binance Will List Pyth Network (PYTH) with Seed Tag Applied,PYTHUSDT,spot,1.0,0.4923,0.4922,0.0002,1
+GLM,F2,1708574741,1708596000,876c56d9ebbb4b7c8857c3ac766fa141,Binance Futures Will Launch USDⓈ-M GLM Perpetual Contract With Up to 50x Leverage,GLMUSDT,fut,1.0,0.3465,0.3447,0.0052,1
+METIS,S,1710143970,1710158400,a73748f501dc48f6ba3d68d724052492,Binance Will List Metis (METIS) with Seed Tag Applied,METISUSDT,spot,1.0,129.93,129.97,0.0003,1
+METIS,F2,1710217805,1710230400,7f840e0a2d964bf2bac08cb421ad88eb,Binance Futures Will Launch METISUSDT and WLDUSDC Perpetual Contracts With Up to 75x Leverage,METISUSDT,fut,1.0,132.89,132.441,0.0034,1
+TAO,S,1712817838,1712836800,dd856efc9c1a4a209eb48992e190e4d6,Binance Will List Bittensor (TAO) with Seed Tag Applied,TAOUSDT,spot,1.0,572.7,572.9,0.0003,1
+TURBO,F,1717075701,1717081200,03b61187504b4a6fb6b48b63c47f6440,Binance Futures Will Launch USDT-Margined TURBO Perpetual Contract With Up to 50x Leverage,TURBOUSDT,fut,1.0,0.008224,0.0082059,0.0022,1
+MEW,F,1718625601,1718632800,a24509568bee43f48fa46501ecfb2264,Binance Futures Will Launch USDⓈ-M MEW Perpetual Contract With Up to 50x Leverage,MEWUSDT,fut,1.0,0.004418,0.004417,0.0002,1
+BANANA,F2,1723636805,1723687200,78925b1330584febb9baca0b45ac8e40,Binance Futures Will Launch USDⓈ-M BANANA Perpetual Contract With Up to 50x Leverage,BANANAUSDT,fut,1.0,42.636,42.69,0.0013,1
+RARE,F2,1723712406,1723726800,44bfa36ce0014714bbe2ee096d94d982,Binance Futures Will Launch USDⓈ-Margined G and RARE Perpetual Contracts With Up to 50x Leverage,RAREUSDT,fut,1.0,0.1391,0.14588,0.0476,1
+SYN,F2,1723797002,1723809600,016d5773ad3b4d27bb17266161e130a3,Binance Futures Will Launch USDⓈ-Margined SYN Perpetual Contract With up to 50x Leverage,SYNUSDT,fut,1.0,0.6383,0.6392,0.0014,1
+VOXEL,F2,1724142606,1724148000,e1ed21ef41494e02ae5c2c4cde57c766,Binance Futures Will Launch USDⓈ-Margined VOXEL Perpetual Contract With up to 50x Leverage,VOXELUSDT,fut,1.0,0.2188,0.2186,0.0009,1
+BRETT,F,1724144406,1724148000,679489378226489d8247e4bd3cd5352a,Binance Futures Will Launch USDⓈ-Margined BRETT Perpetual Contract With up to 50x Leverage,BRETTUSDT,fut,1.0,0.08828,0.0883,0.0002,1
+DOGS,S,1724172121,1724673600,fc967d5825774984829b96943a42fadf,Introducing Dogs (DOGS) on Binance Launchpool! Farm DOGS by Staking BNB and FDUSD,DOGSUSDT,spot,1.0,0.0012386,0.001238,0.0005,1
+SUN,F2,1724325882,1724331600,adac46dd47b142aebfa1c003c17af568,Binance Futures Will Launch USDⓈ-Margined POPCAT and SUN Perpetual Contracts With Up to 75x Leverage,SUNUSDT,fut,1.0,0.026783,0.026812,0.0011,1
+POPCAT,F,1724325882,1724331600,adac46dd47b142aebfa1c003c17af568,Binance Futures Will Launch USDⓈ-Margined POPCAT and SUN Perpetual Contracts With Up to 75x Leverage,POPCATUSDT,fut,1.0,0.6684,0.6677,0.001,1
+DOGS,F2,1724657401,1724673600,54cf9ec60fc244e3af12beb950e764bd,Binance Futures Will Launch USDⓈ-Margined NULS and DOGS Perpetual Contracts With up to 75x Leverage,DOGSUSDT,fut,1.0,0.0012397,0.001238,0.0014,1
+FLUX,F2,1725343224,1725346800,a94c75d222eb4eeab209f805ecc1dd85,Binance Futures Will Launch USDⓈ-Margined FLUX Perpetual Contract With up to 75x Leverage,FLUXUSDT,fut,1.0,0.6059,0.6071,0.002,1
+QUICK,F2,1725595201,1725598800,bf54c97c02e146848eb2c4584849a207,Binance Futures Will Launch USDⓈ-Margined QUICK Perpetual Contract With up to 75x Leverage,QUICKUSDT,fut,1.0,0.04322,0.04322,0.0,1
+RPL,F2,1725877801,1725883200,1aa255e593f140c3a7d76f543ed4a540,Binance Futures Will Launch USDⓈ-Margined RPL Perpetual Contract With up to 75x Leverage,RPLUSDT,fut,1.0,11.43,11.424,0.0005,1
+HMSTR,S,1726153299,1727352000,4ff1ed79c8e44acfba1d8f4e5a23dd64,Introducing Hamster Kombat (HMSTR) on Binance Launchpool and Super Earn!,HMSTRUSDT,spot,1.0,0.006635,0.006636,0.0002,1
+UXLINK,F,1726405472,1726412400,9b691e1dece149c08d5fc0918d4bb9fb,Binance Futures Will Launch USDⓈ-Margined UXLINK Perpetual Contract With up to 75x Leverage,UXLINKUSDT,fut,1.0,0.3837,0.3848,0.0029,1
+NEIRO,S,1726465502,1726480800,4336ae4908154736acff8302509f7a05,"Binance Will List First Neiro on Ethereum (NEIRO), Turbo (TURBO), and Baby Doge Coin (1MBABYDOGE) with Seed Tag Applied",NEIROUSDT,spot,1.0,0.00037888,0.00406,2.3717,0
+NEIRO,F2,1726475435,1726484400,7fc53c11624b4d788fa97521a3480cda,Binance Futures Will Launch USDⓈ-Margined NEIROUSDT and 1MBABYDOGEUSDT Perpetual Contracts With up to 75x Leverage,NEIROUSDT,fut,1.0,0.0003785,0.00406,2.3727,0
+BABYDOGE,F,1726475435,1726484400,7fc53c11624b4d788fa97521a3480cda,Binance Futures Will Launch USDⓈ-Margined NEIROUSDT and 1MBABYDOGEUSDT Perpetual Contracts With up to 75x Leverage,1MBABYDOGEUSDT,fut,1000000.0,0.0018447,1.8501e-09,0.0029,1
+HMSTR,F2,1726482602,1727352000,cc509cb14e244c4b9be2cea3b0998bcd,Binance Futures Will Launch USDⓈ-Margined CATIUSDT and HMSTRUSDT Perpetual Contracts With up to 75x Leverage,HMSTRUSDT,fut,1.0,0.006639,0.006636,0.0005,1
+CATI,F2,1726482602,1726830000,cc509cb14e244c4b9be2cea3b0998bcd,Binance Futures Will Launch USDⓈ-Margined CATIUSDT and HMSTRUSDT Perpetual Contracts With up to 75x Leverage,CATIUSDT,fut,1.0,0.9194,0.92,0.0007,1
+KDA,F2,1726659001,1726664400,abfcc4f0f4424827925ab6280e02d989,Binance Futures Will Launch USDⓈ-Margined KDAUSDT Perpetual Contract With up to 75x Leverage,KDAUSDT,fut,1.0,0.6484,0.6484,0.0,1
+FIDA,F2,1726741822,1726747200,967f02731484419086c460185c1be4f8,Binance Futures Will Launch USDⓈ-Margined FIDAUSDT Perpetual Contract With up to 75x Leverage,FIDAUSDT,fut,1.0,0.335,0.3351,0.0003,1
+FIO,F2,1726824612,1726830000,6313150ba4994a3db95d7685931e81be,Binance Futures Will Launch USDⓈ-Margined FIOUSDT Perpetual Contract With up to 75x Leverage,FIOUSDT,fut,1.0,0.03924,0.03919,0.0013,1
+GHST,F2,1727089206,1727096400,5525973324074b1bb539bbf44ced52af,Binance Futures Will Launch USDⓈ-Margined GHSTUSDT Perpetual Contract With up to 75x Leverage,GHSTUSDT,fut,1.0,1.111,1.1044,0.006,1
+DIA,F2,1727865144,1727870400,b2552cf226ed409990663ea2a8fc089f,Binance Futures Will Launch USDⓈ-Margined DIAUSDT Perpetual Contract With up to 75x Leverage,DIAUSDT,fut,1.0,0.6435,0.6453,0.0028,1
+MOODENG,F,1729843231,1729850400,5e93f7cd3f9a47e194085f969ac57b85,Binance Futures Will Launch USDⓈ-Margined MOODENGUSDT Perpetual Contract With up to 75x Leverage,MOODENGUSDT,fut,1.0,0.24314,0.24332,0.0007,1
+SAFE,F,1729852200,1729857600,7b091f5c38324434a9bdd252e4788442,Binance Futures Will Launch USDⓈ-Margined SAFEUSDT Perpetual Contract With up to 75x Leverage,SAFEUSDT,fut,1.0,1.4313,1.4332,0.0013,1
+SANTOS,F2,1730116800,1730124000,dbd05b4f89ae4974912d790eba516b4c,Binance Futures Will Launch USDⓈ-Margined SANTOSUSDT Perpetual Contract With up to 75x Leverage,SANTOSUSDT,fut,1.0,5.354,5.358,0.0007,1
+PONKE,F,1730716223,1730721600,a55d38732b34452ab9f78ac8832af59c,Binance Futures Will Launch USDⓈ-Margined PONKEUSDT Perpetual Contract With up to 75x Leverage,PONKEUSDT,fut,1.0,0.449,0.4491,0.0002,1
+CETUS,S,1730869807,1730894400,2faa229be2ba4b758bbeb1859f63ba36,Binance Will List Cow Protocol (COW) and Cetus Protocol (CETUS) with Seed Tag Applied,CETUSUSDT,spot,1.0,0.4106,0.40924,0.0033,1
+MOG,F,1730975333,1730980800,209355888f0042f788899dd1a04a0052,Binance Futures Will Launch USDⓈ-Margined 1000000MOGUSDT Perpetual Contract With up to 75x Leverage,1000000MOGUSDT,fut,1000000.0,2.0234,2.0206e-06,0.0014,1
+DRIFT,F,1731074582,1731078000,8f3b03e494c94360b9985edc5402fbac,"Binance Futures Will Launch USDⓈ-Margined GRASSUSDT, DRIFTUSDT, and SWELLUSDT Perpetual Contracts With up to 75x Leverage",DRIFTUSDT,fut,1.0,1.6891,1.7479,0.0342,1
+SWELL,F,1731074582,1731081600,8f3b03e494c94360b9985edc5402fbac,"Binance Futures Will Launch USDⓈ-Margined GRASSUSDT, DRIFTUSDT, and SWELLUSDT Perpetual Contracts With up to 75x Leverage",SWELLUSDT,fut,1.0,0.0615,0.06154,0.0007,1
+GRASS,F,1731074582,1731078000,8f3b03e494c94360b9985edc5402fbac,"Binance Futures Will Launch USDⓈ-Margined GRASSUSDT, DRIFTUSDT, and SWELLUSDT Perpetual Contracts With up to 75x Leverage",GRASSUSDT,fut,1.0,2.9126,2.9117,0.0003,1
+HIPPO,F,1731493800,1731499200,220339ba12bd451c8362ad8501ea87e9,Binance Futures Will Launch USDⓈ-Margined HIPPOUSDT and 1000XUSDT Perpetual Contract With up to 75x Leverage,HIPPOUSDT,fut,1.0,0.01923,0.019158,0.0038,1
+DEGEN,F,1731663013,1731668400,e25f171ca86342e9b7c160cc1697a090,Binance Futures Will Launch USDⓈ-Margined DEGENUSDT Perpetual Contract With up to 75x Leverage,DEGENUSDT,fut,1.0,0.026054,0.026052,0.0001,1
+AKT,F,1731922212,1731927600,f6577bdd30d542e0af4f76a14dfeb241,Binance Futures Will Launch USDⓈ-Margined BANUSDT and AKTUSDT Perpetual Contracts With up to 75x Leverage,AKTUSDT,fut,1.0,4.167,4.166,0.0002,1
+SCRT,F2,1732181402,1732186800,c214b24b9f004196aa12fb1e6736572b,Binance Futures Will Launch USDⓈ-Margined SLERFUSDT and SCRTUSDT Perpetual Contracts With up to 75x Leverage,SCRTUSDT,fut,1.0,0.4727,0.4723,0.0008,1
+CHEEMS,F,1732527302,1732532400,3dd2c1e3f5f040ac9f7a94c6597ef842,Binance Futures Will Launch USDⓈ-Margined 1000WHYUSDT and 1000CHEEMSUSDT Perpetual Contracts With up to 75x Leverage,1000CHEEMSUSDT,fut,1000.0,0.000623,6.22e-07,0.0016,1
+AERO,F,1733313823,1733320800,beac1e0a0edf4fe69d5e5c45f9d60343,Binance Futures Will Launch USDⓈ-Margined KAIAUSDT and AEROUSDT Perpetual Contracts With up to 75x Leverage,AEROUSDT,fut,1.0,1.8848,1.881,0.002,1
+KAIA,F2,1733313823,1733320800,beac1e0a0edf4fe69d5e5c45f9d60343,Binance Futures Will Launch USDⓈ-Margined KAIAUSDT and AEROUSDT Perpetual Contracts With up to 75x Leverage,KAIAUSDT,fut,1.0,0.3321,0.3316,0.0015,1
+ORCA,S,1733474058,1733490000,b8b988973b88493192f2e43ba26da331,Binance Will List Across Protocol (ACX) and Orca (ORCA) with Seed Tag Applied,ORCAUSDT,spot,1.0,6.283,6.29,0.0011,1
+ACX,S,1733474058,1733490000,b8b988973b88493192f2e43ba26da331,Binance Will List Across Protocol (ACX) and Orca (ORCA) with Seed Tag Applied,ACXUSDT,spot,1.0,0.9782,0.9767,0.0015,1
+ME,S,1733815340,1733842800,d4f72bdd82d44a0591ee40d41f0b44d5,Binance Will List Magic Eden (ME) with Seed Tag Applied,MEUSDT,spot,1.0,5.184,5.1794,0.0009,1
+VIRTUAL,F,1733822380,1733832000,43f5771df16344a8b5ce26f67d21fc0d,"Binance Futures Will Launch USDⓈ-Margined RAYSOLUSDT, KOMAUSDT, VIRTUALUSDT, and SPXUSDT Perpetual Contracts With up to 75x Leverage",VIRTUALUSDT,fut,1.0,1.7507,1.7484,0.0013,1
+AVA,F2,1734086380,1734094800,a0f34963d1024f0b898eedc18f45d416,Binance Futures Will Launch USDⓈ-Margined AVAUSDT and DEGOUSDT Perpetual Contracts With up to 75x Leverage,AVAUSDT,fut,1.0,2.2774,2.2756,0.0008,1
+DEGO,F2,1734086380,1734094800,a0f34963d1024f0b898eedc18f45d416,Binance Futures Will Launch USDⓈ-Margined AVAUSDT and DEGOUSDT Perpetual Contracts With up to 75x Leverage,DEGOUSDT,fut,1.0,3.379,3.374,0.0015,1
+MOCA,F,1734340783,1734346800,ac2a521d90164583bffd0a1be79e4d1f,Binance Futures Will Launch USDⓈ-Margined MOCAUSDT Perpetual Contract With up to 75x Leverage,MOCAUSDT,fut,1.0,0.1466,0.14655,0.0003,1
+LUMIA,F2,1734514149,1734519600,c6420ba80fe54282970e1d69cafa56a4,Binance Futures Will Launch USDⓈ-Margined LUMIAUSDT Perpetual Contract With up to 75x Leverage,LUMIAUSDT,fut,1.0,1.715,1.7186,0.0021,1
+CGPT,F,1734710650,1734721200,804bea6cf51a4edc9079962ff77bb3b1,"Binance Futures Will Launch USDⓈ-Margined AIXBTUSDT, FARTCOINUSDT, KMNOUSDT and CGPTUSDT Perpetual Contracts With up to 75x Leverage",CGPTUSDT,fut,1.0,0.25583,0.25591,0.0003,1
+AIXBT,F,1734710650,1734717600,804bea6cf51a4edc9079962ff77bb3b1,"Binance Futures Will Launch USDⓈ-Margined AIXBTUSDT, FARTCOINUSDT, KMNOUSDT and CGPTUSDT Perpetual Contracts With up to 75x Leverage",AIXBTUSDT,fut,1.0,0.3277,0.32776,0.0002,1
+KMNO,F,1734710650,1734721200,804bea6cf51a4edc9079962ff77bb3b1,"Binance Futures Will Launch USDⓈ-Margined AIXBTUSDT, FARTCOINUSDT, KMNOUSDT and CGPTUSDT Perpetual Contracts With up to 75x Leverage",KMNOUSDT,fut,1.0,0.17071,0.17038,0.0019,1
+HIVE,F2,1734945318,1734951600,3711e9a08327401780ef31aea01ead1b,Binance Futures Will Launch USDⓈ-Margined HIVEUSDT Perpetual Contract With up to 75x Leverage,HIVEUSDT,fut,1.0,0.34692,0.3466,0.0009,1
+DEXE,F2,1735031705,1735038000,a9c8bddb0f544726b4401718ee116ba7,Binance Futures Will Launch USDⓈ-Margined DEXEUSDT Perpetual Contract With up to 75x Leverage,DEXEUSDT,fut,1.0,13.554,13.707,0.0112,1
+PHA,F2,1735550106,1735556400,17af86f7c0c645be8e37b5546279eca2,Binance Futures Will Launch USDⓈ-Margined PHAUSDT and DFUSDT Perpetual Contracts With up to 75x Leverage,PHAUSDT,fut,1.0,0.36259,0.36288,0.0008,1
+GRIFFAIN,F,1735815037,1735822800,2e58ae9924344fbf878fcd559bfdec81,"Binance Futures Will Launch USDⓈ-Margined GRIFFAINUSDT, AI16ZUSDT and ZEREBROUSDT Perpetual Contracts With up to 75x Leverage",GRIFFAINUSDT,fut,1.0,0.42639,0.4254,0.0023,1
+ZEREBRO,F,1735815037,1735826400,2e58ae9924344fbf878fcd559bfdec81,"Binance Futures Will Launch USDⓈ-Margined GRIFFAINUSDT, AI16ZUSDT and ZEREBROUSDT Perpetual Contracts With up to 75x Leverage",ZEREBROUSDT,fut,1.0,0.6283,0.6275,0.0013,1
+COOKIE,F,1736240280,1736247600,681bdbc5f5aa4f24bad0f4cd931c0670,"Binance Futures Will Launch USDⓈ-Margined COOKIEUSDT, ALCHUSDT, and SWARMSUSDT Perpetual Contracts With up to 75x Leverage",COOKIEUSDT,fut,1.0,0.5702,0.57185,0.0029,1
+PROM,F2,1736937009,1736942400,cdaaf231d42d4946a755b31a85019526,Binance Futures Will Launch USDⓈ-Margined PROMUSDT Perpetual Contract With up to 75x Leverage,PROMUSDT,fut,1.0,7.764,7.737,0.0035,1
+AVAAI,F,1737108423,1737118800,8a43963ad2a748179893ed0b43e194ff,Binance Futures Will Launch USDⓈ-Margined ARCUSDT and AVAAIUSDT Perpetual Contracts With up to 25x Leverage,AVAAIUSDT,fut,1.0,0.1629,0.16238,0.0032,1
+ARC,F,1737108423,1737118800,8a43963ad2a748179893ed0b43e194ff,Binance Futures Will Launch USDⓈ-Margined ARCUSDT and AVAAIUSDT Perpetual Contracts With up to 25x Leverage,ARCUSDT,fut,1.0,0.35772,0.357,0.002,1
+VTHO,F2,1737531016,1737536400,8fec694cfde14cc281e66970b1ebb065,Binance Futures Will Launch USDⓈ-Margined VTHOUSDT Perpetual Contract With up to 75x Leverage,VTHOUSDT,fut,1.0,0.006876,0.006906,0.0044,1
+GPS,F,1739804936,1739811600,11ee45a06d054e698f18fe1ed964b401,Binance Futures Will Launch USDⓈ-Margined GPSUSDT and SHELLUSDT Perpetual Contracts With up to 25x Leverage,GPSUSDT,fut,1.0,0.11,0.11093,0.0084,1
+VIC,F2,1741791567,1741798800,08e0ea0b2c534dffab50f42c3776895c,Binance Futures Will Launch USDⓈ-Margined VICUSDT Perpetual Contract With Up To 75x Leverage,VICUSDT,fut,1.0,0.2911,0.2912,0.0003,1
+BANANAS31,F,1742456964,1742634000,347f9455d9b94d258498df2e2d5e56a7,Binance Futures Will Launch Multiple USDⓈ-Margined Perpetual Contracts With up to 25x Leverage,BANANAS31USDT,fut,1.0,0.00554,0.0055586,0.0034,1
+PLUME,F,1742553975,1742562000,35c693260c6b44169e7dfbc40f454cca,Binance Futures Will Launch USDⓈ-Margined BRUSDT and PLUMEUSDT Perpetual Contracts With up to 25x Leverage,PLUMEUSDT,fut,1.0,0.1843,0.18463,0.0018,1
+JELLYJELLY,F,1743002170,1743004800,815acb27cc2146d2b3f2a4fe933f11d9,Binance Futures Will Launch USDⓈ-Margined JELLYJELLYUSDT and MAVIAUSDT Perpetual Contracts,JELLYJELLYUSDT,fut,1.0,0.01794,0.017907,0.0018,1
+MAVIA,F,1743002170,1743008400,815acb27cc2146d2b3f2a4fe933f11d9,Binance Futures Will Launch USDⓈ-Margined JELLYJELLYUSDT and MAVIAUSDT Perpetual Contracts,MAVIAUSDT,fut,1.0,0.4415,0.442,0.0011,1
+MLN,F2,1743404526,1743408000,08f802493a6a424db8906c07c0c0eb17,Binance Futures Will Launch USDⓈ-Margined FUNUSDT and MLNUSDT Perpetual Contracts,MLNUSDT,fut,1.0,11.76,11.78,0.0017,1
+ATH,F,1743601087,1743606000,6fa586322cfa4cdf899255841fee5a94,Binance Futures Will Launch USDⓈ-Margined ATHUSDT Perpetual Contract,ATHUSDT,fut,1.0,0.02847,0.02848,0.0004,1
+XCN,F,1744377313,1744383600,c3f1c445148049f8a5cbe3c152753fea,Binance Futures Will Launch USDⓈ-Margined XCNUSDT Perpetual Contract,XCNUSDT,fut,1.0,0.02094,0.02095,0.0005,1
+DEEP,F,1745304689,1745308800,96c5a17661a2488f894189ad4ab3cb83,Binance Futures Will Launch USDⓈ-Margined DEEPUSDT Perpetual Contract,DEEPUSDT,fut,1.0,0.19224,0.19306,0.0043,1
+FIS,F2,1745557375,1745564400,dff0e35e8be64f5fbc642af6a2ccccfb,Binance Futures Will Launch USDⓈ-Margined MEMEFIUSDT and FISUSDT Perpetual Contracts,FISUSDT,fut,1.0,0.20725,0.2073,0.0002,1
+JST,F2,1745825387,1745830800,88b67d724cf64f3f9fd6b92ea0f91620,Binance Futures Will Launch USDⓈ-Margined JSTUSDT Perpetual Contract,JSTUSDT,fut,1.0,0.038959,0.03897,0.0003,1
+PUNDIX,F2,1746001831,1746007200,63155163bce541f5856d416efa71c6e8,Binance Futures Will Launch USDⓈ-Margined PUNDIXUSDT and CTKUSDT Perpetual Contracts,PUNDIXUSDT,fut,1.0,0.4771,0.478,0.0019,1
+CTK,F2,1746001831,1746007200,63155163bce541f5856d416efa71c6e8,Binance Futures Will Launch USDⓈ-Margined PUNDIXUSDT and CTKUSDT Perpetual Contracts,CTKUSDT,fut,1.0,0.4309,0.432,0.0025,1
+ASR,F2,1746517100,1746522000,af987bb3d3864e81ba2ab5ce4e97186a,Binance Futures Will Launch USDⓈ-Margined ASRUSDT and ALPINEUSDT Perpetual Contracts,ASRUSDT,fut,1.0,1.65,1.651,0.0006,1
+ALPINE,F2,1746517100,1746522000,af987bb3d3864e81ba2ab5ce4e97186a,Binance Futures Will Launch USDⓈ-Margined ASRUSDT and ALPINEUSDT Perpetual Contracts,ALPINEUSDT,fut,1.0,0.9465,0.9468,0.0003,1
+SYRUP,S,1746530720,1746543600,2ebd8f9d2acc4123a9f372a650760b66,Binance Will List Maple Finance (SYRUP) and Kamino Finance (KMNO) with Seed Tag Applied,SYRUPUSDT,spot,1.0,0.2098,0.21011,0.0015,1
+ZKJ,F,1747121660,1747126800,21868e668aec4f359abcd3bf581330b6,Binance Futures Will Launch USDⓈ-Margined ZKJUSDT and SKYAIUSDT Perpetual Contracts,ZKJUSDT,fut,1.0,2.071,2.0725,0.0007,1
+SKYAI,F,1747121660,1747126800,21868e668aec4f359abcd3bf581330b6,Binance Futures Will Launch USDⓈ-Margined ZKJUSDT and SKYAIUSDT Perpetual Contracts,SKYAIUSDT,fut,1.0,0.08428,0.08413,0.0018,1
+CVC,F2,1747377375,1747382400,bbe829426ad844b9b9dac62f878d1e67,Binance Futures Will Launch USDⓈ-Margined CVCUSDT Perpetual Contract,CVCUSDT,fut,1.0,0.11844,0.11864,0.0017,1
+MERL,F,1748428430,1748505600,90c9ef3a52a4420b8b8480dd9aeecc9b,Binance Futures Will Launch USDⓈ-Margined MERLUSDT Perpetual Contract,MERLUSDT,fut,1.0,0.12861,0.12865,0.0003,1
+HYPE,F,1748594200,1748599200,9166fe6f7b8a4b438262df3a040b007b,Binance Futures Will Launch USDⓈ-Margined HYPEUSDT Perpetual Contract,HYPEUSDT,fut,1.0,31.382,31.362,0.0006,1
+PORT3,F,1748942076,1749024000,85203b0d244841839bd77d3fc829d02e,Binance Futures Will Launch USDⓈ-Margined PUFFERUSDT and PORT3USDT Perpetual Contracts,PORT3USDT,fut,1.0,0.05279,0.05276,0.0006,1
+PUFFER,F,1748942076,1749024000,85203b0d244841839bd77d3fc829d02e,Binance Futures Will Launch USDⓈ-Margined PUFFERUSDT and PORT3USDT Perpetual Contracts,PUFFERUSDT,fut,1.0,0.20631,0.2068,0.0024,1
+TAIKO,F,1749636920,1749643200,1bc235e6cafc4b5e8ce5c279523bc87e,Binance Futures Will Launch USDⓈ-Margined TAIKOUSDT and SQDUSDT Perpetual Contracts (2025-06-11),TAIKOUSDT,fut,1.0,0.5332,0.5336,0.0007,1
+SQD,F,1749636920,1749643200,1bc235e6cafc4b5e8ce5c279523bc87e,Binance Futures Will Launch USDⓈ-Margined TAIKOUSDT and SQDUSDT Perpetual Contracts (2025-06-11),SQDUSDT,fut,1.0,0.23717,0.23917,0.0084,1
+OL,F,1750843841,1750849200,80889caa7146492f9de2a2627fa30a4d,Binance Futures Will Launch USDⓈ-Margined OLUSDT Perpetual Contract (2025-06-25),OLUSDT,fut,1.0,0.03074,0.03075,0.0003,1
+IDOL,F,1751613087,1751619600,ace718d550c546b6a0e6db56af71f956,Binance Futures Will Launch USDⓈ-Margined BULLAUSDT and IDOLUSDT Perpetual Contracts (2025-07-04),IDOLUSDT,fut,1.0,0.01292,0.01296,0.0031,1
+CVX,F2,1753250402,1753268400,b7b3a116013145569a9850f197c8cbe4,"Binance Futures Will Launch USDⓈ-Margined PENGUUSDC, CVXUSDT and SLPUSDT Perpetual Contracts (2025-07-23)",CVXUSDT,fut,1.0,4.856,4.864,0.0016,1
+SLP,F2,1753250402,1753268400,b7b3a116013145569a9850f197c8cbe4,"Binance Futures Will Launch USDⓈ-Margined PENGUUSDC, CVXUSDT and SLPUSDT Perpetual Contracts (2025-07-23)",SLPUSDT,fut,1.0,0.002055,0.00206,0.0024,1
+ZORA,F,1753436738,1753441200,b8d4d5be7c894e1f9bf2c5e091da85e9,Binance Futures Will Launch USDⓈ-Margined ZORAUSDT and TAGUSDT Perpetual Contracts (2025-07-25),ZORAUSDT,fut,1.0,0.05745,0.057435,0.0003,1
+TAG,F,1753436738,1753441200,b8d4d5be7c894e1f9bf2c5e091da85e9,Binance Futures Will Launch USDⓈ-Margined ZORAUSDT and TAGUSDT Perpetual Contracts (2025-07-25),TAGUSDT,fut,1.0,0.0007437,0.0007424,0.0017,1
+ESPORTS,F,1753775200,1753783200,9111be0e852d4d68addb987a260d5b8d,Binance Futures Will Launch USDⓈ-Margined ZRCUSDT and ESPORTSUSDT Perpetual Contracts (2025-07-29),ESPORTSUSDT,fut,1.0,0.115,0.11472,0.0024,1
+ZRC,F,1753775200,1753779600,9111be0e852d4d68addb987a260d5b8d,Binance Futures Will Launch USDⓈ-Margined ZRCUSDT and ESPORTSUSDT Perpetual Contracts (2025-07-29),ZRCUSDT,fut,1.0,0.03493,0.03498,0.0014,1
+CARV,F,1754578630,1754582400,60aa3350c7694b93946de18b3998d227,Binance Futures Will Launch USDⓈ-Margined YALAUSDT and CARVUSDT Perpetual Contracts (2025-08-07),CARVUSDT,fut,1.0,0.3051,0.3037,0.0046,1
+XNY,F,1755078048,1755082800,ab94bf6e3cc24c98866dff13a981258a,Binance Futures Will Launch USDⓈ-Margined AIOUSDT and XNYUSDT Perpetual Contracts (2025-08-13),XNYUSDT,fut,1.0,0.01331,0.013296,0.0011,1
+USELESS,F,1755254813,1755259200,76c269080e8247fea630b60c7449532e,Binance Futures Will Launch USDⓈ-Margined USELESSUSDT Perpetual Contract (2025-08-15),USELESSUSDT,fut,1.0,0.365,0.3646,0.0011,1
+ARIA,F,1756892990,1756897200,a5db4c0a05bb4c80aa0591972c19defd,Binance Futures Will Launch USDⓈ-Margined ARIAUSDT and TAKEUSDT Perpetual Contracts (2025-09-03),ARIAUSDT,fut,1.0,0.09986,0.10006,0.002,1
+FLOCK,F,1757395717,1757397600,4009f8bd8d85456189e9265d311b25de,Binance Futures Will Launch USDⓈ-Margined FLOCKUSDT and SKYUSDT Perpetual Contracts (2025-09-09),FLOCKUSDT,fut,1.0,0.3863,0.38757,0.0033,1
+PUMP,S,1757590673,1757592000,94ab969a74a8480799d03934b4720411,Binance Will List Pump.fun (PUMP) with Seed Tag Applied,PUMPUSDT,spot,1.0,0.005905,0.005905,0.0,1
+XPIN,F,1757659854,1757664000,4426d75b5b7f47f89a11f622739d6186,Binance Futures Will Launch USDⓈ-Margined XPINUSDT Perpetual Contract (2025-09-12),XPINUSDT,fut,1.0,0.0015777,0.0015704,0.0046,1
+TOSHI,F,1758080688,1758085200,6c77032dc54146ce83b8b1ab034dfd85,Binance Futures Will Launch USDⓈ-Margined TOSHIUSDT and STBLUSDT Perpetual Contracts (2025-09-17),TOSHIUSDT,fut,1.0,0.0009109,0.0009129,0.0022,1
+FLUID,F,1758705925,1758708000,c35543f806514588b13949a637d75bcd,Binance Futures Will Launch USDⓈ-Margined FLUIDUSDT Perpetual Contract (2025-09-24),FLUIDUSDT,fut,1.0,6.092,6.081,0.0018,1
+ORDER,F,1758879995,1758888000,f7b86984a0d34f4fbfc3204fa93ae344,Binance Futures Will Launch USDⓈ-Margined AKEUSDT and ORDERUSDT Perpetual Contracts (2025-09-26),ORDERUSDT,fut,1.0,0.263,0.26325,0.001,1
+ASTER,S,1759736929,1759752000,ff209dd797b2418198c312a1a266e73a,Binance Will List Aster (ASTER) with Seed Tag Applied,ASTERUSDT,spot,1.0,2.038,2.0387,0.0003,1
+GIGGLE,S,1761361338,1761372000,9de462f111c64723ac54331163e2652c,Binance Will List Giggle Fund (GIGGLE) and SynFutures (F) with Seed Tag Applied,GIGGLEUSDT,spot,1.0,231.28,230.87,0.0018,1
+CLANKER,F,1762942539,1762948800,15f01e2861ac46e2b698212cb220f4d7,Binance Futures Will Launch USDⓈ-Margined CLANKERUSDT and BEATUSDT Perpetual Contracts (2025-11-12),CLANKERUSDT,fut,1.0,69.75,69.508,0.0035,1
+BEAT,F,1762942539,1762948800,15f01e2861ac46e2b698212cb220f4d7,Binance Futures Will Launch USDⓈ-Margined CLANKERUSDT and BEATUSDT Perpetual Contracts (2025-11-12),BEATUSDT,fut,1.0,0.44031,0.43972,0.0013,1
+BANK,S,1763028026,1763042400,fd835b4cd95f4af89c461070994e684d,Binance Will List Lorenzo Protocol (BANK) and Meteora (MET) with Seed Tag Applied,BANKUSDT,spot,1.0,0.0535,0.05357,0.0013,1
+MET,S,1763028026,1763042400,fd835b4cd95f4af89c461070994e684d,Binance Will List Lorenzo Protocol (BANK) and Meteora (MET) with Seed Tag Applied,METUSDT,spot,1.0,0.4646,0.4642,0.0009,1
+GUA,F,1766306007,1766311200,9e90affc1f364000b4ed299a64f3f5bc,"Binance Futures Will Launch USDⓈ-Margined ZKPUSDT, GUAUSDT and IRUSDT Perpetual Contract (2025-12-21)",GUAUSDT,fut,1.0,0.14723,0.14662,0.0042,1
+MAGMA,F,1767181510,1767186000,f5765e4f306042bd8a0cebf546fafd78,Binance Futures Will Launch USDⓈ-Margined COLLECTUSDT and MAGMAUSDT Perpetual Contracts (2025-12-31),MAGMAUSDT,fut,1.0,0.13225,0.1322,0.0004,1
+ZKP,S,1767782346,1767794400,51881f9d018242ce80bed6ce015de2a7,Binance Will List 币安人生 (币安人生) and zkPass (ZKP) with Seed Tag Applied,ZKPUSDT,spot,1.0,0.163,0.1627,0.0018,1
+AIA,F,1768565878,1768906800,31ec31401a8f43ae821f80351fa94857,Binance Futures Will Launch USDⓈ-Margined SPORTFUNUSDT and AIAUSDT Perpetual Contracts (2026-01-16),AIAUSDT,fut,1.0,0.26023,0.25927,0.0037,1
+CFG,S,1773656559,1773666000,bcd4473a511948bf8b305f0f6a695313,Binance Will List Centrifuge (CFG) with Seed Tag Applied,CFGUSDT,spot,1.0,0.1599,0.16002,0.0008,1
+SPCX,F,1779334220,1779336000,4a9484ee10b347d287f514ee3fdd6a29,Binance Futures Will Launch USDⓈ-Margined SPCXUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-05-21),SPCXUSDT,fut,1.0,208.53,187.1,0.1084,0
+OPG,S,1779434315,1779451200,4de6272354be421ba51ea042fd273a8d,Binance Will List Genius Terminal (GENIUS) and OpenGradient (OPG) with Seed Tag Applied,OPGUSDT,spot,1.0,0.2145,0.2143,0.0009,1
+GENIUS,S,1779434315,1779451200,4de6272354be421ba51ea042fd273a8d,Binance Will List Genius Terminal (GENIUS) and OpenGradient (OPG) with Seed Tag Applied,GENIUSUSDT,spot,1.0,0.659,0.6588,0.0003,1
+ZEST,F,1780577062,1780581600,61e41ce0e4b74dc7a794cc6bf9c57d38,Binance Futures Will Launch USDⓈ-Margined ZESTUSDT and BTWUSDT Perpetual Contracts (2026-06-04),ZESTUSDT,fut,1.0,0.22817,0.22791,0.0011,1
+PONS,F,1788674111,1788674400,ca3196e008da448da107d397bae0b4b0,Binance Futures Will Launch USDⓈ-Margined PONSUSDT and 哈基米USDT Perpetual Contracts (2026-09-06),PONSUSDT,fut,1.0,0.7554,0.75407,0.0018,1

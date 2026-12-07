@@ -1,0 +1,15 @@
+{
+ "articles": 2294,
+ "by_kind": {
+  "None": 1433,
+  "F": 497,
+  "S": 364
+ },
+ "candidates": 13,
+ "binance_errors": 0,
+ "confirmed": 12,
+ "identity_fail": 1,
+ "identity_missing": 0,
+ "no_gate_bar": 0
+}
+types: {'S': 6, 'F': 5, 'F2': 0}

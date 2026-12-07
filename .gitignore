@@ -1,4 +1,15 @@
-data/
-logs/
+/data/
+/logs/
 __pycache__/
 *.part
+# Raw exchange data are not redistributed (exchange terms; see paper/SUBMIT.md).
+# Re-download with code/fetch_announcements.py and code/fetch_gate.py; checksums in paper/inputs/raw_sha256.txt.
+paper/inputs/data/announcements.json
+paper/inputs/data/gate_pairs.json
+paper/inputs/data_meta.tgz
+# LaTeX build files (rebuilt by paper/scripts/build.py)
+paper/main.aux
+paper/main.bbl
+paper/main.blg
+paper/main.log
+paper/main.out

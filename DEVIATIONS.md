@@ -1,0 +1,72 @@
+# Deviations from the pre-analysis plan found AFTER the results (2026-11-17) were seen
+
+Everything here was decided after the estimates in `results/` and `results_4h/` (titan, 2026-11-17 20:44 and 22:45 UTC)
+had been read. None of it is confirmatory. The pre-registered outputs are not overwritten; corrected runs go to
+separate folders and are reported next to the original numbers.
+
+## D1. Token-identity check in the 4-hour sample compared prices at different times (bug)
+- Logged: 2026-12-07 12:56 UTC, before the corrected run was started.
+- Plan (Amendment 1): keep an event only if the Gate close and the Binance close 24 hours after the Binance listing time
+  differ by less than 5% in log terms.
+- What the code did: `build_events.py` takes `t` = start of the Gate bar 24 h after the listing bar and compares the Gate
+  close of the bar opened at `t` with the close of the Binance **1-hour** bar opened at `t`. With 1-hour Gate bars the two
+  closes are at the same instant (t+1h). With 4-hour Gate bars the Gate close is at t+4h and the Binance close at t+1h,
+  a 3-hour gap, so volatile new listings fail the 5% rule for price movement rather than for token identity.
+- Evidence: 48 of 197 events failed the check in the 4-hour build; 46 of the 48 log gaps lie between 0.050 and 0.22 (the
+  other two, NEIRO, are 2.33 = a different token). The same coins pass easily in the hourly build: ZKP 0.0006 (1h) vs
+  0.0596 (4h), AIA 0.0037 vs 0.0672, ZEST 0.0004 vs 0.0820.
+- Fix: compare with the Binance 1-hour bar opened at `t + 3h` (closes at t+4h, the Gate close time). One line, in
+  `code/build_events_d1.py`; no change for 1-hour bars. Run by `code/run_d1.sh` into `d1/` on titan; `analyze.py` is
+  unchanged.
+- Reporting: the original 4-hour result (n = 70) stays the reported secondary result; the D1 rerun is reported beside it
+  as a post-results correction.
+- Run note (added 2026-12-07 after the run): an SSH retry loop started `run_d1.sh` three times from 12:57 UTC, so the
+  first outputs came from overlapping runs. They were moved to `d1_prev_overlapping/` and one clean run was made,
+  started 13:01 and finished 13:02 UTC; the paper reports the clean run (`d1/`). Estimates are identical in both; only
+  the placebo mean differs (overlapping run +0.02%, clean run +0.01%; same placebo p), because the placebo draws follow the order of events
+  within multi-coin announcements, which is not fixed across runs.
+
+## D2. Gate perpetual markets were never downloaded (implementation gap, not fixed)
+- Plan: "the coin has a Gate USDT market (spot, else perpetual)" and a robustness check "spot-only and
+  perpetual-only Gate markets".
+- What the code did: `fetch_gate.py` downloads Gate **spot** USDT pairs only. Every event and control is a Gate spot
+  market, and the spot-only / perpetual-only robustness check could not be run. Not fixed: adding perpetuals now would
+  change the sample after the results were seen.
+
+## D3. "One event per coin: the first Binance announcement naming it" was implemented as "the first eligible one"
+- What the code did: `build_events.py` keeps, per coin, the first S/F announcement that passes the inclusion rules.
+  If a coin's first announcement fails them (e.g. Gate history too short, or before the hourly window), a later
+  announcement can enter. In the hourly sample this concerns AERO (first named in the Dec 2024 perpetual launch),
+  HYPE (May 2025 perpetual), ZKP (Dec 2025 perpetual), OPG and GENIUS (earlier perpetual launches, April 2026) and
+  AIA (named in a Sept 2025 Binance Alpha / futures announcement): 6 of the 11 hourly events.
+- Reporting: described as implemented; an exploratory sensitivity that drops such events is computed from the
+  saved per-event file (`paper/scripts/make_numbers.py`), labelled exploratory.
+
+## D4. Prefixed tickers in spot-listing titles (bug, found by the news check, not fixed)
+- Logged: 2026-12-07 (evening, Beijing time), after the results and after D1-D3. Found while doing the plan's news check
+  for the ten largest run-ups: BABYDOGE's pre-announcement window contains Binance's own spot-listing announcement.
+- What the code did: `build_events.py` reads spot-listing tickers from the title as written (e.g. "(1MBABYDOGE)",
+  "(1000SATS)") and looks up the Binance spot market only as `SYMUSDT`, but strips the 1000/1000000/1M prefixes from
+  perpetual symbols. A coin whose first Binance spot listing used a prefixed ticker therefore loses its S event (no Gate
+  pair "1MBABYDOGE"), and a perpetual launch announced hours later is typed F (spot lookup "BABYDOGEUSDT" finds nothing)
+  instead of F2, with the spot announcement inside its pre-announcement window.
+- Affected: 4 catalog-48 spot titles carry a prefixed ticker. Analysed events affected: BABYDOGE in the 4-hour sample
+  (spot announcement 2.8 h before the perpetual announcement); SATS and BABYDOGE in the D1 sample; none in the hourly
+  sample. (Generated by `paper/scripts/make_numbers.py`, keys `d4.*`.)
+- Reporting: not fixed (re-typing events would change the pre-registered sample after the results). Exploratory
+  sensitivity without the affected events in Table 5 of the paper; the 4-hour mean stays positive and significant.
+
+## Fresh-sample check (Amendment 1): not available, no fix possible within the plan
+- The fresh block is `{}` because no event announced after 2026-09-24 passed the rules (0 events in both samples;
+  the code needs more than 2). Diagnosis in `paper/inputs/diag_fresh.json` (`paper/scripts/diag_fresh.py`):
+  24 catalog-48 articles from 2026-09-25 to the last article (2026-11-11); 20 are tokenized-stock / TradFi / bStock /
+  pre-market items excluded by the title filter; the remaining crypto listings are CT (perpetual, 2026-10-01: on Gate
+  spot only 0.9 days before), PREDICT (spot, 2026-10-29: no Gate spot USDT market), RWUSD (stablecoin) and
+  HYPEUSDC/TRXUSDC (USDC perpetuals of coins already listed). Not a code bug; the plan's sample period ends on
+  2026-11-15, so the window cannot be extended without a new amendment.
+
+## News check (pre-registered, descriptive): done 2026-12-07
+- Plan: "the run-up is explained by other news (checked for the 10 largest events by reading the coin's own
+  announcements, reported descriptively)". Done by web search over the 24 h window ending at the start of each
+  announcement bar; findings and source URLs in `paper/inputs/news_check.csv`, table C3 in the paper. Changes no
+  estimate.

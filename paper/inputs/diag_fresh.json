@@ -1,0 +1,55 @@
+{
+ "fresh_after_utc": "2026-09-25 00:00",
+ "latest_article_utc": "2026-11-11 09:45",
+ "articles_fresh": 24,
+ "skipped_by_title_filter": 20,
+ "other_titles": 0,
+ "kind_S": 2,
+ "kind_F": 2,
+ "missing_body_F": 0,
+ "coin_mentions": [
+  {
+   "sym": "CT",
+   "kind": "F",
+   "release": "2026-10-01 06:30",
+   "title": "Binance Futures Will Launch USDⓈ-Margined CTUSDT Perpetual Contract (2026-10-01)",
+   "gate_first_1h": "2026-09-30 10:00",
+   "stage": "on Gate < 8 days before announcement",
+   "gate_days_before": 0.9
+  },
+  {
+   "sym": "PREDICT",
+   "kind": "S",
+   "release": "2026-10-29 11:48",
+   "title": "Binance Will List Predict (PREDICT) with Seed Tag Applied",
+   "stage": "not on Gate spot (USDT)"
+  }
+ ],
+ "funnel": {
+  "on Gate < 8 days before announcement": 1,
+  "not on Gate spot (USDT)": 1
+ },
+ "skip_words": {
+  "tradfi": 8,
+  "stock": 1,
+  "bstock": 5,
+  "will add 7 bstocks tokenized securities as collateral": 1,
+  "will add 4 bstocks tokenized securities as collateral": 2,
+  "will add 5 bstocks tokenized securities as collateral": 2,
+  "pre-market": 1
+ },
+ "hourly_period": {
+  "gate1h_start_utc": "2025-11-07 18:00",
+  "gate1h_end_utc": "2026-11-17 17:00",
+  "articles": 285,
+  "skipped_by_title_filter": 161,
+  "other_titles": 25,
+  "S": 23,
+  "F": 76,
+  "funnel": {
+   "not on Gate": 65,
+   "on Gate < 8 days before": 41,
+   "candidate": 13
+  }
+ }
+}

@@ -1,0 +1,56 @@
+list page 1: 50 items, 2294/2294
+list page 2: 50 items, 2294/2294
+list page 3: 50 items, 2294/2294
+list page 4: 50 items, 2294/2294
+list page 5: 50 items, 2294/2294
+list page 6: 50 items, 2294/2294
+list page 7: 50 items, 2294/2294
+list page 8: 50 items, 2294/2294
+list page 9: 50 items, 2294/2294
+list page 10: 50 items, 2294/2294
+list page 11: 50 items, 2294/2294
+list page 12: 50 items, 2294/2294
+list page 13: 50 items, 2294/2294
+list page 14: 50 items, 2294/2294
+list page 15: 50 items, 2294/2294
+list page 16: 50 items, 2294/2294
+list page 17: 50 items, 2294/2294
+list page 18: 50 items, 2294/2294
+list page 19: 50 items, 2294/2294
+list page 20: 50 items, 2294/2294
+list page 21: 50 items, 2294/2294
+list page 22: 50 items, 2294/2294
+list page 23: 50 items, 2294/2294
+list page 24: 50 items, 2294/2294
+list page 25: 50 items, 2294/2294
+list page 26: 50 items, 2294/2294
+list page 27: 50 items, 2294/2294
+list page 28: 50 items, 2294/2294
+list page 29: 50 items, 2294/2294
+list page 30: 50 items, 2294/2294
+list page 31: 50 items, 2294/2294
+list page 32: 50 items, 2294/2294
+list page 33: 50 items, 2294/2294
+list page 34: 50 items, 2294/2294
+list page 35: 50 items, 2294/2294
+list page 36: 50 items, 2294/2294
+list page 37: 50 items, 2294/2294
+list page 38: 50 items, 2294/2294
+list page 39: 50 items, 2294/2294
+list page 40: 50 items, 2294/2294
+list page 41: 50 items, 2294/2294
+list page 42: 50 items, 2294/2294
+list page 43: 50 items, 2294/2294
+list page 44: 50 items, 2294/2294
+list page 45: 50 items, 2294/2294
+list page 46: 44 items, 2294/2294
+list page 47 error IndexError('list index out of range')
+2294 articles listed (feed total 2294); 398 bodies to fetch
+bodies 50/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 100/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 150/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 200/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 250/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 300/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+bodies 350/398  errors {'list': 1, 'detail': 0, 'parse': 0}
+DONE 2294 articles; errors {'list': 1, 'detail': 0, 'parse': 0}

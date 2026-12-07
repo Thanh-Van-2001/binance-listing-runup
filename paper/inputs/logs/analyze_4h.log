@@ -1,0 +1,127 @@
+matrix 8502 hours x 2001 pairs, from 2023-01-01 00:00:00
+control exclusions: 38 tokenized stocks
+events: 149 identity-ok, 147 analysed, 2 dropped for coverage
+/mnt/data1/thanh/listing_leakage/code/analyze.py:197: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  P = P.assign(year=pd.to_datetime(P.release, unit="s").dt.year, wkend=pd.to_datetime(P.release, unit="s").dt.dayofweek >= 5)
+
+== PRIMARY (S+F): n=70
+  ar_pre24         mean   +6.59%  median  +2.95%  t +2.96  p 0.0045  wilcoxon 0.0104  pos 59%  (n 70, G 60)
+  ar_pre4          mean   +0.90%  median  +0.80%  t +0.67  p 0.5024  wilcoxon 0.0810  pos 59%  (n 70, G 60)
+  ar_ann2list      mean   +8.55%  median  +2.68%  t +2.90  p 0.0052  wilcoxon 0.0003  pos 56%  (n 70, G 60)
+  ar_post24        mean   +8.24%  median  +7.82%  t +2.73  p 0.0084  wilcoxon 0.0027  pos 64%  (n 70, G 60)
+  ar_vol24         mean  +47.12%  median +38.62%  t +3.27  p 0.0018  wilcoxon 0.0044  pos 61%  (n 70, G 60)
+  armed_pre24      mean   +7.31%  median  +3.32%  t +3.32  p 0.0015  wilcoxon 0.0021  pos 64%  (n 70, G 60)
+  ar5_pre24        mean   +6.99%  median  +3.51%  t +3.13  p 0.0027  wilcoxon 0.0018  pos 66%  (n 70, G 60)
+  ar20_pre24       mean   +6.49%  median  +2.00%  t +2.92  p 0.0050  wilcoxon 0.0077  pos 67%  (n 70, G 60)
+  arvm_pre24       mean   +6.90%  median  +4.27%  t +3.20  p 0.0022  wilcoxon 0.0028  pos 67%  (n 70, G 60)
+  ar_pre24_winsor  mean   +6.20%  median  +2.95%  t +3.06  p 0.0034  wilcoxon 0.0104  pos 59%  (n 70, G 60)
+
+== type S: n=20
+  ar_pre24         mean   +0.11%  median  -1.78%  t +0.05  p 0.9594  wilcoxon 0.6441  pos 35%  (n 20, G 17)
+  ar_pre4          mean   +1.31%  median  +1.37%  t +1.77  p 0.0953  wilcoxon 0.0505  pos 65%  (n 20, G 17)
+  ar_ann2list      mean  +21.77%  median +15.57%  t +2.55  p 0.0215  wilcoxon 0.0026  pos 90%  (n 20, G 17)
+  ar_post24        mean  +14.45%  median +11.10%  t +1.76  p 0.0973  wilcoxon 0.0448  pos 70%  (n 20, G 17)
+  ar_vol24         mean  +45.07%  median +49.80%  t +3.32  p 0.0043  wilcoxon 0.0056  pos 70%  (n 20, G 17)
+  armed_pre24      mean   +0.94%  median  -1.82%  t +0.43  p 0.6694  wilcoxon 0.9632  pos 40%  (n 20, G 17)
+  ar5_pre24        mean   +0.82%  median  -0.95%  t +0.39  p 0.6987  wilcoxon 0.7819  pos 45%  (n 20, G 17)
+  ar20_pre24       mean   +0.37%  median  -2.17%  t +0.18  p 0.8612  wilcoxon 0.8536  pos 45%  (n 20, G 17)
+  arvm_pre24       mean   +0.87%  median  -0.21%  t +0.39  p 0.7040  wilcoxon 0.8900  pos 50%  (n 20, G 17)
+  ar_pre24_winsor  mean   +0.20%  median  -1.78%  t +0.10  p 0.9253  wilcoxon 0.6777  pos 35%  (n 20, G 17)
+
+== type F: n=50
+  ar_pre24         mean   +9.19%  median  +4.14%  t +3.14  p 0.0031  wilcoxon 0.0022  pos 68%  (n 50, G 43)
+  ar_pre4          mean   +0.73%  median  +0.73%  t +0.40  p 0.6935  wilcoxon 0.3917  pos 56%  (n 50, G 43)
+  ar_ann2list      mean   +3.26%  median  +0.00%  t +2.04  p 0.0474  wilcoxon 0.0480  pos 42%  (n 50, G 43)
+  ar_post24        mean   +5.76%  median  +6.32%  t +2.15  p 0.0376  wilcoxon 0.0301  pos 62%  (n 50, G 43)
+  ar_vol24         mean  +47.95%  median +10.46%  t +2.46  p 0.0183  wilcoxon 0.0583  pos 58%  (n 50, G 43)
+  armed_pre24      mean   +9.86%  median  +4.06%  t +3.42  p 0.0014  wilcoxon 0.0006  pos 74%  (n 50, G 43)
+  ar5_pre24        mean   +9.46%  median  +5.00%  t +3.22  p 0.0025  wilcoxon 0.0007  pos 74%  (n 50, G 43)
+  ar20_pre24       mean   +8.94%  median  +3.69%  t +3.05  p 0.0040  wilcoxon 0.0019  pos 76%  (n 50, G 43)
+  arvm_pre24       mean   +9.31%  median  +5.00%  t +3.31  p 0.0019  wilcoxon 0.0012  pos 74%  (n 50, G 43)
+  ar_pre24_winsor  mean   +8.79%  median  +4.14%  t +3.25  p 0.0023  wilcoxon 0.0022  pos 68%  (n 50, G 43)
+
+== type F2: n=77
+  ar_pre24         mean   +8.95%  median  +2.41%  t +3.39  p 0.0012  wilcoxon 0.0056  pos 58%  (n 77, G 71)
+  ar_pre4          mean   +1.03%  median  -0.11%  t +1.47  p 0.1452  wilcoxon 0.5436  pos 48%  (n 77, G 71)
+  ar_ann2list      mean   +7.52%  median  +3.20%  t +4.79  p 0.0000  wilcoxon 0.0000  pos 60%  (n 77, G 71)
+  ar_post24        mean   +5.81%  median  +5.58%  t +2.98  p 0.0040  wilcoxon 0.0010  pos 70%  (n 77, G 71)
+  ar_vol24         mean  +94.27%  median +72.22%  t +5.13  p 0.0000  wilcoxon 0.0000  pos 74%  (n 77, G 71)
+  armed_pre24      mean   +9.64%  median  +2.43%  t +3.65  p 0.0005  wilcoxon 0.0007  pos 64%  (n 77, G 71)
+  ar5_pre24        mean   +9.10%  median  +3.28%  t +3.36  p 0.0012  wilcoxon 0.0016  pos 62%  (n 77, G 71)
+  ar20_pre24       mean   +8.94%  median  +2.54%  t +3.42  p 0.0010  wilcoxon 0.0020  pos 61%  (n 77, G 71)
+  arvm_pre24       mean   +9.09%  median  +2.32%  t +3.42  p 0.0011  wilcoxon 0.0016  pos 61%  (n 77, G 71)
+  ar_pre24_winsor  mean   +8.74%  median  +2.41%  t +3.59  p 0.0006  wilcoxon 0.0040  pos 58%  (n 77, G 71)
+
+== year 2023: n=9
+  ar_pre24         mean   +6.91%  median  +8.32%  t +2.07  p 0.0721  wilcoxon 0.1641  pos 56%  (n 9, G 9)
+  ar_pre4          mean   +1.92%  median  +2.33%  t +1.73  p 0.1227  wilcoxon 0.1641  pos 56%  (n 9, G 9)
+  ar_ann2list      mean  +14.58%  median +15.12%  t +3.19  p 0.0129  wilcoxon 0.0273  pos 89%  (n 9, G 9)
+  ar_post24        mean   +9.78%  median  +8.65%  t +1.46  p 0.1831  wilcoxon 0.2500  pos 56%  (n 9, G 9)
+  ar_vol24         mean  +57.06%  median +78.06%  t +2.83  p 0.0221  wilcoxon 0.0391  pos 78%  (n 9, G 9)
+  armed_pre24      mean   +7.11%  median  +8.19%  t +1.91  p 0.0928  wilcoxon 0.1641  pos 56%  (n 9, G 9)
+  ar5_pre24        mean   +7.27%  median  +7.72%  t +2.39  p 0.0441  wilcoxon 0.0742  pos 67%  (n 9, G 9)
+  ar20_pre24       mean   +7.63%  median  +6.54%  t +2.15  p 0.0641  wilcoxon 0.0977  pos 78%  (n 9, G 9)
+  arvm_pre24       mean   +7.89%  median  +6.82%  t +2.29  p 0.0513  wilcoxon 0.0742  pos 78%  (n 9, G 9)
+  ar_pre24_winsor  mean   +6.92%  median  +8.32%  t +2.10  p 0.0688  wilcoxon 0.1641  pos 56%  (n 9, G 9)
+
+== year 2024: n=26
+  ar_pre24         mean  +10.24%  median  +3.20%  t +2.17  p 0.0419  wilcoxon 0.0391  pos 58%  (n 26, G 22)
+  ar_pre4          mean   +0.52%  median  +0.18%  t +0.17  p 0.8684  wilcoxon 0.6556  pos 50%  (n 26, G 22)
+  ar_ann2list      mean   +5.69%  median  +0.00%  t +0.97  p 0.3433  wilcoxon 0.0712  pos 42%  (n 26, G 22)
+  ar_post24        mean   +6.62%  median  +9.05%  t +1.15  p 0.2622  wilcoxon 0.1207  pos 62%  (n 26, G 22)
+  ar_vol24         mean  +91.34%  median +53.45%  t +2.74  p 0.0122  wilcoxon 0.0190  pos 62%  (n 26, G 22)
+  armed_pre24      mean  +11.46%  median  +3.47%  t +2.47  p 0.0222  wilcoxon 0.0103  pos 73%  (n 26, G 22)
+  ar5_pre24        mean  +10.39%  median  +3.77%  t +2.21  p 0.0382  wilcoxon 0.0127  pos 69%  (n 26, G 22)
+  ar20_pre24       mean  +10.13%  median  +4.09%  t +2.17  p 0.0416  wilcoxon 0.0251  pos 73%  (n 26, G 22)
+  arvm_pre24       mean  +10.49%  median  +5.19%  t +2.26  p 0.0344  wilcoxon 0.0251  pos 73%  (n 26, G 22)
+  ar_pre24_winsor  mean   +9.94%  median  +3.20%  t +2.27  p 0.0336  wilcoxon 0.0391  pos 58%  (n 26, G 22)
+
+== year 2025: n=31
+  ar_pre24         mean   +3.56%  median  +1.09%  t +1.21  p 0.2362  wilcoxon 0.3941  pos 61%  (n 31, G 26)
+  ar_pre4          mean   +0.93%  median  +0.81%  t +0.58  p 0.5644  wilcoxon 0.1814  pos 65%  (n 31, G 26)
+  ar_ann2list      mean   +7.71%  median  +1.00%  t +1.85  p 0.0767  wilcoxon 0.0495  pos 55%  (n 31, G 26)
+  ar_post24        mean   +9.05%  median  +6.95%  t +2.02  p 0.0547  wilcoxon 0.0163  pos 71%  (n 31, G 26)
+  ar_vol24         mean  +10.48%  median +10.11%  t +0.83  p 0.4130  wilcoxon 0.5483  pos 58%  (n 31, G 26)
+  armed_pre24      mean   +4.09%  median  +2.71%  t +1.42  p 0.1668  wilcoxon 0.2270  pos 61%  (n 31, G 26)
+  ar5_pre24        mean   +4.16%  median  +2.47%  t +1.40  p 0.1732  wilcoxon 0.2270  pos 65%  (n 31, G 26)
+  ar20_pre24       mean   +3.22%  median  +1.42%  t +1.09  p 0.2868  wilcoxon 0.4678  pos 61%  (n 31, G 26)
+  arvm_pre24       mean   +3.85%  median  +3.04%  t +1.41  p 0.1708  wilcoxon 0.3276  pos 61%  (n 31, G 26)
+  ar_pre24_winsor  mean   +3.38%  median  +1.09%  t +1.20  p 0.2406  wilcoxon 0.3941  pos 61%  (n 31, G 26)
+
+== year 2026: n=4
+  ar_pre24         mean   +5.66%  median  +1.29%  t +0.81  p 0.5022  wilcoxon nan  pos 50%  (n 4, G 3)
+  ar_pre4          mean   +0.87%  median  +1.14%  t +0.68  p 0.5678  wilcoxon nan  pos 75%  (n 4, G 3)
+  ar_ann2list      mean  +20.07%  median +17.44%  t +2.00  p 0.1833  wilcoxon nan  pos 75%  (n 4, G 3)
+  ar_post24        mean   +9.08%  median +10.13%  t +0.78  p 0.5175  wilcoxon nan  pos 50%  (n 4, G 3)
+  ar_vol24         mean  +21.36%  median +19.79%  t +0.75  p 0.5295  wilcoxon nan  pos 50%  (n 4, G 3)
+  armed_pre24      mean   +5.77%  median  +2.33%  t +0.93  p 0.4518  wilcoxon nan  pos 50%  (n 4, G 3)
+  ar5_pre24        mean   +6.28%  median  +0.51%  t +0.74  p 0.5342  wilcoxon nan  pos 50%  (n 4, G 3)
+  ar20_pre24       mean   +5.54%  median  +2.03%  t +0.90  p 0.4631  wilcoxon nan  pos 50%  (n 4, G 3)
+  arvm_pre24       mean   +4.96%  median  +2.00%  t +0.90  p 0.4632  wilcoxon nan  pos 50%  (n 4, G 3)
+  ar_pre24_winsor  mean   +5.53%  median  +1.29%  t +0.81  p 0.5021  wilcoxon nan  pos 50%  (n 4, G 3)
+
+== weekday announcements: n=66
+  ar_pre24         mean   +6.71%  median  +2.02%  t +2.91  p 0.0053  wilcoxon 0.0151  pos 58%  (n 66, G 56)
+  ar_pre4          mean   +1.03%  median  +0.81%  t +0.73  p 0.4698  wilcoxon 0.0431  pos 61%  (n 66, G 56)
+  ar_ann2list      mean   +7.41%  median  +3.14%  t +2.73  p 0.0084  wilcoxon 0.0004  pos 58%  (n 66, G 56)
+  ar_post24        mean   +7.25%  median  +7.82%  t +2.52  p 0.0146  wilcoxon 0.0035  pos 65%  (n 66, G 56)
+  ar_vol24         mean  +46.77%  median +23.44%  t +3.08  p 0.0032  wilcoxon 0.0109  pos 61%  (n 66, G 56)
+  armed_pre24      mean   +7.53%  median  +3.17%  t +3.30  p 0.0017  wilcoxon 0.0030  pos 64%  (n 66, G 56)
+  ar5_pre24        mean   +7.08%  median  +3.07%  t +3.07  p 0.0034  wilcoxon 0.0025  pos 65%  (n 66, G 56)
+  ar20_pre24       mean   +6.63%  median  +1.67%  t +2.88  p 0.0057  wilcoxon 0.0090  pos 67%  (n 66, G 56)
+  arvm_pre24       mean   +7.14%  median  +4.27%  t +3.21  p 0.0022  wilcoxon 0.0035  pos 67%  (n 66, G 56)
+  ar_pre24_winsor  mean   +6.31%  median  +2.02%  t +3.01  p 0.0040  wilcoxon 0.0151  pos 58%  (n 66, G 56)
+
+placebo ...
+  placebo 0/1000
+  placebo 100/1000
+  placebo 200/1000
+  placebo 300/1000
+  placebo 400/1000
+  placebo 500/1000
+  placebo 600/1000
+  placebo 700/1000
+  placebo 800/1000
+  placebo 900/1000
+placebo: {'B': 1000, 'mean': 0.0009177395036645131, 'sd': 0.008840598545454752, 'q95': 0.014286663558913637, 'p_upper': 0.001998001998001998}
+written results_4h/results.json

@@ -1,0 +1,8 @@
+9456df1|2026-11-18T03:44:32+07:00|Amendment 2: state the commit time in UTC correctly
+7d244e6|2026-11-18T03:44:15+07:00|Amendment 2 (before any estimate): control-filter bug fix; 4-hour secondary sample built in full
+aa1e707|2026-11-18T00:09:13+07:00|Fill-in fetch: bodies only for articles from Dec 2022 (sample period)
+d64c056|2026-11-17T20:41:28+07:00|Slower pacing and 429 back-off for the announcement body fetch; post-fetch pipeline
+02162bc|2026-11-17T20:39:57+07:00|Event builder (Binance-kline confirmed listings, token identity check) and pre-registered analysis
+2664fa6|2026-11-17T20:37:13+07:00|Plan amendment 1: fresh-sample check, token identity, coverage, bar timing (before results)
+d6d7cbb|2026-11-17T20:35:23+07:00|Fetchers for Binance listing announcements and Gate hourly candles
+eb152cf|2026-11-17T20:30:42+07:00|Pre-analysis plan for the Binance listing run-up study
